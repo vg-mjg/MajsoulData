@@ -12310,9 +12310,9 @@
         "shopName": {
           "chs": "风车花田",
           "chs_t": "風車花田",
-          "en": "tbd",
-          "jp": "tbd",
-          "kr": "tbd"
+          "en": "Among the Wildflowers",
+          "jp": "風車と花畑",
+          "kr": "꽃밭의 풍차"
         },
         "soldItemId": 30700010,
         "soldItemName": {
@@ -76775,9 +76775,9 @@
           "name": {
             "chs": "风车花田",
             "chs_t": "風車花田",
-            "en": "tbd",
-            "jp": "tbd",
-            "kr": "tbd"
+            "en": "Among the Wildflowers",
+            "jp": "風車と花畑",
+            "kr": "꽃밭의 풍차"
           }
         },
         "zone": "1,2,3"

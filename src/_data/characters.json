@@ -458744,29 +458744,6 @@
         "type": "lobby_normal"
       },
       {
-        "audio": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/audio/sound/mofei/lobby/lobby_normalmax2.mp3",
-        "bondLimit": 0,
-        "category": 1,
-        "levelLimit": 5,
-        "text": {
-          "name": {
-            "chs": "大厅交互语音7",
-            "chs_t": "大廳交互語音7",
-            "en": "Lobby Interactive Voice 7",
-            "jp": "メイン7",
-            "kr": "로비 상호작용7"
-          },
-          "words": {
-            "chs": "呼——呼——啊、睡着了，还做了一个美梦……内容？当然是梦见我画完交稿了……现实太残酷了，我还是继续去做梦吧，放心，我马上就能在梦里画完，等我……",
-            "chs_t": "呼——呼——啊、睡著了，還做了一個美夢……內容？當然是夢見我畫完交稿了……現實太殘酷了，我還是繼續去做夢吧，放心，我馬上就能在夢裡畫完，等我……",
-            "en": "Mmm... Huh?! I nodded off... and I was having such a good dream, too. What was it about? I got the chapter in on time, of course... Ugh, reality is so cruel. Better go back to sleep. Don't worry, I'll finish it in my dream. Just hang on...",
-            "jp": "すぅ……むにゃむにゃ……ハッ、寝落ちしてた、\nしかもいい夢見てた……内容？　\nもちろん原稿を提出できた夢よ……\nハァ、現実はなんて残酷なんだ……もう一回夢を見よう。\nああ、心配ご無用、夢の中で描き上げるから、待ってて……",
-            "kr": "새근…… 음냐음냐…… 헉, 졸다가 잠들었네. 게다가 좋은 꿈을 꿨어…… 내용? 당연히 원고를 제출하는 꿈이지…… 하아, 현실은 어쩜 이렇게 잔혹할까…… 한 번 더 꿈을 꿔야겠어. 아아, 걱정 마, 꿈속에서 다 그릴 테니까 기다려 줘……"
-          }
-        },
-        "type": "lobby_normal"
-      },
-      {
         "audio": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/audio/sound/mofei/lobby/lobby_normalmax3.mp3",
         "bondLimit": 0,
         "category": 1,
@@ -458785,6 +458762,29 @@
             "en": "Do you know what scares a shojo manga artist more than anything? Running out of ideas! I mean... I've been single for all 27 years of my life. How am I supposed to know what people in love even do? Please, you've gotta help me...",
             "jp": "君は少女漫画家にとって何が一番怖いか知ってる？\nそりゃネタ切れだよ！　ああ…そうだよね、\n２７年物の喪女が、人類が恋愛してる時に何するかなんてわかるわけがない……。\nお願い、助けて……。",
             "kr": "넌 순정만화가에게 있어서 뭐가 가장 두려운지 알아? 그건 소재 고갈이야! 아아… 그럼 그렇지, 27년 된 모태솔로가, 인류가 연애할 때 뭘 하는지 알 리 없잖아…… 부탁이야, 도와줘……"
+          }
+        },
+        "type": "lobby_normal"
+      },
+      {
+        "audio": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/audio/sound/mofei/lobby/lobby_normalmax2.mp3",
+        "bondLimit": 0,
+        "category": 1,
+        "levelLimit": 5,
+        "text": {
+          "name": {
+            "chs": "大厅交互语音7",
+            "chs_t": "大廳交互語音7",
+            "en": "Lobby Interactive Voice 7",
+            "jp": "メイン7",
+            "kr": "로비 상호작용7"
+          },
+          "words": {
+            "chs": "呼——呼——啊、睡着了，还做了一个美梦……内容？当然是梦见我画完交稿了……现实太残酷了，我还是继续去做梦吧，放心，我马上就能在梦里画完，等我……",
+            "chs_t": "呼——呼——啊、睡著了，還做了一個美夢……內容？當然是夢見我畫完交稿了……現實太殘酷了，我還是繼續去做夢吧，放心，我馬上就能在夢裡畫完，等我……",
+            "en": "Mmm... Huh?! I nodded off... and I was having such a good dream, too. What was it about? I got the chapter in on time, of course... Ugh, reality is so cruel. Better go back to sleep. Don't worry, I'll finish it in my dream. Just hang on...",
+            "jp": "すぅ……むにゃむにゃ……ハッ、寝落ちしてた、\nしかもいい夢見てた……内容？　\nもちろん原稿を提出できた夢よ……\nハァ、現実はなんて残酷なんだ……もう一回夢を見よう。\nああ、心配ご無用、夢の中で描き上げるから、待ってて……",
+            "kr": "새근…… 음냐음냐…… 헉, 졸다가 잠들었네. 게다가 좋은 꿈을 꿨어…… 내용? 당연히 원고를 제출하는 꿈이지…… 하아, 현실은 어쩜 이렇게 잔혹할까…… 한 번 더 꿈을 꿔야겠어. 아아, 걱정 마, 꿈속에서 다 그릴 테니까 기다려 줘……"
           }
         },
         "type": "lobby_normal"
@@ -462285,7 +462285,7 @@
             "chs": "我不太擅长和人打交道，每次上课前，都会把玩偶摆在琴凳上，预先模拟和学生的互动……不过现在，我有了一个更好的倾听者，就连我没有说出口的心声也能领会。这就是，所谓的“知音”吧？",
             "chs_t": "我不太擅長和人打交道，每次上課前，都會把玩偶擺在琴凳上，預先模擬和學生的互動……不過現在，我有了一個更好的傾聽者，就連我沒有說出口的心聲也能領會。這就是，所謂的「知音」吧？",
             "en": "I struggle with people. I used to practice my lectures in front of plushies on the piano bench. But now, I have a real listener who hears what goes unsaid. A true confidant, I suppose.",
-            "jp": "人付き合いは、苦手です。\n授業の前は、毎回必ずぬいぐるみを椅子に置いて、生徒さんとの交流をシミュレーションしないことには安心できないのです。\n……でも今は、心に秘めた言葉もわかってくれる、良い聴き手がここにいます。\nこういう人のことを、「知音」というそうですね。",
+            "jp": "人付き合いは、苦手です。\n授業の前は、毎回必ずぬいぐるみを椅子に置いて、\n生徒さんとの交流をシミュレーションしないことには安心できないのです。\n……でも今は、心に秘めた言葉もわかってくれる、良い聴き手がここにいます。\nこういう人のことを、「知音」というそうですね。",
             "kr": "인간관계는 서툴러요. 수업 전에 매번 인형을 의자에 놓고, 학생을 상대하는 상황을 시뮬레이션해 보지 않으면 안심할 수가 없어서…… 하지만, 지금은 마음속에 숨겨 둔 말을 알아주는 좋은 청자가 여기 있으니까요. 이런 사람을 '지음'이라고 부른다고 하네요."
           }
         },
@@ -462377,8 +462377,8 @@
             "chs": "旋律，节奏，还有和弦……我都已经没有什么能教你的了。不过，在这之后，你还愿意的话……那个，可以和我一起，一起谱写属于我们的全新乐章吗？",
             "chs_t": "旋律、節奏，還有和弦……我已經沒有什麼能教你的了。不過，在這之後，如我你還願意的話……那個，可以和我一起，譜寫屬於我們的全新樂章嗎？",
             "en": "Rhythm, melody, harmony... I have taught you everything I know. But if you're willing... could we perhaps compose a new movement together?",
-            "jp": "リズム、メロディー、ハーモニー……これ以上あなたに教えることはありません。\nただ、もしあなたが良ければ、の話ですが……。\n今後も、私と二人で、曲を一緒に作れたらと、思うのですが……。",
-            "kr": "리듬, 멜로디, 하모니…… 이 이상 당신에게 가르칠 건 없어요. 하지만, 만약 당신만 괜찮다면 말이지만…… 앞으로도, 저와 둘이서, 곡을 함께 만들면 좋겠다고 생각합니다만……"
+            "jp": "リズム、メロディー、ハーモニー……\nこれ以上あなたに教えることはありません。\nただ、もしあなたが良ければ、の話ですが……。\n今後も、私と一緒に、二人だけの曲を作れたらと、思うのですが……",
+            "kr": "리듬, 멜로디, 하모니…… 이 이상 당신에게 가르칠 건 없어요. 하지만, 만약 당신만 괜찮다면 말이지만…… 앞으로도, 저와 함께, 둘만의 곡을 만들 수 있으면 좋겠다고 생각합니다만……"
           }
         },
         "type": "lobby_qiyue"
@@ -462446,7 +462446,7 @@
             "chs": "我是泠星，之后将负责你的钢琴讲习，请多指教。有些紧张吗？没关系，我会根据你的天赋和情况制定最合理的训练计划……嗯，就从重新拥抱乐感开始吧。",
             "chs_t": "我是泠星，之後將負責你的鋼琴講習，請多指教。有些緊張嗎？沒關係，我會根據你的天賦和情況制定最適合的訓練計畫……嗯，就從重新找回樂感開始吧。",
             "en": "I am Reisei. I'll be overseeing your piano tutorials. Nervous? Don't be. I will tailor a regimen to your specific aptitude. Let's begin by tuning back into your musical intuition.",
-            "jp": "こんにちは、これからあなたのピアノレッスンを担当します、レイセイです。\nよろしくお願いします。\n……緊張しているようですね？\n大丈夫ですよ、あなたの能力に合わせた、最も合理的な計画のもとにレッスンを進めますので。\n……そうですね、まずは、音感を養うことから始めましょうか。",
+            "jp": "こんにちは、これからあなたのピアノレッスンを担当します、レイセイです。\nよろしくお願いします。\n……緊張しているようですね？\n大丈夫ですよ、あなたの能力に合わせた、最も合理的な計画のもとにレッスンを進めますので。\n……そうですね、まずは、音楽的なセンスを磨くことから始めましょうか。",
             "kr": "안녕하세요. 앞으로 당신의 피아노 레슨을 맡은 레이세이입니다. 잘 부탁드려요. ……긴장하신 것 같네요? 괜찮아요, 당신 실력에 맞춰 가장 합리적인 계획에 따라 레슨을 진행할 거니까요. ……그러면 우선은 음감을 기르는 것부터 시작할까요?"
           }
         },

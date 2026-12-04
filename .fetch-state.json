@@ -8,19 +8,19 @@
       "resource_version": "0.16.299"
     },
     "en": {
-      "bundle_hash": "9c4705293ea8be3c83513a1ee87042a8742f7899",
-      "manifest_generated_at": "2026-11-25T23:05:39Z",
-      "resource_version": "0.16.290"
+      "bundle_hash": "fb4045593b143f29e197bec07679911fa20ea653",
+      "manifest_generated_at": "2026-12-02T23:05:40Z",
+      "resource_version": "0.16.292"
     },
     "jp": {
-      "bundle_hash": "bbdee0b791db4f41053100ff0924ce083db18dbf",
-      "manifest_generated_at": "2026-11-29T23:00:30Z",
-      "resource_version": "0.16.291"
+      "bundle_hash": "0be2ad707d677765944b350b27c4139b2f802f32",
+      "manifest_generated_at": "2026-12-02T23:06:47Z",
+      "resource_version": "0.16.292"
     },
     "kr": {
-      "bundle_hash": "21d32d4be60427b231ca83372306cd7dde49a417",
-      "manifest_generated_at": "2026-11-25T23:09:11Z",
-      "resource_version": "0.16.290"
+      "bundle_hash": "f2589d814cc34566e4d73188f4dda2d08db4f4bf",
+      "manifest_generated_at": "2026-12-02T23:07:51Z",
+      "resource_version": "0.16.292"
     }
   },
   "schema_version": 6

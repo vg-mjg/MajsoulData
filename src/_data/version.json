@@ -7,24 +7,24 @@
     "resource_version": "0.16.299"
   },
   "en": {
-    "generated_at": "2026-11-25T23:05:39Z",
+    "generated_at": "2026-12-02T23:05:40Z",
     "issuer": "en",
     "lua_version": "0.11.603",
     "product_version": "4.0.13",
-    "resource_version": "0.16.290"
+    "resource_version": "0.16.292"
   },
   "jp": {
-    "generated_at": "2026-11-29T23:00:30Z",
+    "generated_at": "2026-12-02T23:06:47Z",
     "issuer": "jp",
     "lua_version": "0.11.603",
     "product_version": "4.0.18",
-    "resource_version": "0.16.291"
+    "resource_version": "0.16.292"
   },
   "kr": {
-    "generated_at": "2026-11-25T23:09:11Z",
+    "generated_at": "2026-12-02T23:07:51Z",
     "issuer": "kr",
     "lua_version": "0.11.603",
     "product_version": "4.0.15",
-    "resource_version": "0.16.290"
+    "resource_version": "0.16.292"
   }
 }
