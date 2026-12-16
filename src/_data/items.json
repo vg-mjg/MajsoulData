@@ -12077,6 +12077,253 @@
         }
       },
       {
+        "count": 1500,
+        "shopId": 5511,
+        "shopName": {
+          "chs": "欢颂邀约",
+          "chs_t": "歡頌邀約",
+          "en": "Once Upon a Snowtime",
+          "jp": "歓びのキャロル",
+          "kr": "겨울동화로의 초대"
+        },
+        "soldItemId": 400108,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#400108",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5512,
+        "shopName": {
+          "chs": "欢颂邀约",
+          "chs_t": "歡頌邀約",
+          "en": "Once Upon a Snowtime",
+          "jp": "歓びのキャロル",
+          "kr": "겨울동화로의 초대"
+        },
+        "soldItemId": 40012003,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#40012003",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5513,
+        "shopName": {
+          "chs": "温愈之境",
+          "chs_t": "溫愈之境",
+          "en": "Morning Made Tender",
+          "jp": "ぬくもりの温泉郷",
+          "kr": "따뜻한 치유"
+        },
+        "soldItemId": 401908,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#401908",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5514,
+        "shopName": {
+          "chs": "欢颂邀约",
+          "chs_t": "歡頌邀約",
+          "en": "Once Upon a Snowtime",
+          "jp": "歓びのキャロル",
+          "kr": "겨울동화로의 초대"
+        },
+        "soldItemId": 404506,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#404506",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5515,
+        "shopName": {
+          "chs": "欢颂邀约",
+          "chs_t": "歡頌邀約",
+          "en": "Once Upon a Snowtime",
+          "jp": "歓びのキャロル",
+          "kr": "겨울동화로의 초대"
+        },
+        "soldItemId": 402807,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#402807",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5516,
+        "shopName": {
+          "chs": "温愈之境",
+          "chs_t": "溫愈之境",
+          "en": "Morning Made Tender",
+          "jp": "ぬくもりの温泉郷",
+          "kr": "따뜻한 치유"
+        },
+        "soldItemId": 400808,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#400808",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5517,
+        "shopName": {
+          "chs": "温愈之境",
+          "chs_t": "溫愈之境",
+          "en": "Morning Made Tender",
+          "jp": "ぬくもりの温泉郷",
+          "kr": "따뜻한 치유"
+        },
+        "soldItemId": 401106,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#401106",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5518,
+        "shopName": {
+          "chs": "雪间春信",
+          "chs_t": "雪間春信",
+          "en": "Snowkissed Tidings",
+          "jp": "雪間の春兆",
+          "kr": "흰 눈 사이의 봄편지"
+        },
+        "soldItemId": 400508,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#400508",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5519,
+        "shopName": {
+          "chs": "纯白乐章",
+          "chs_t": "純白樂章",
+          "en": "Song of the Bells",
+          "jp": "ユキノソナタ",
+          "kr": "순백의 악장"
+        },
+        "soldItemId": 404806,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#404806",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 1500,
+        "shopId": 5520,
+        "shopName": {
+          "chs": "纯白乐章",
+          "chs_t": "純白樂章",
+          "en": "Song of the Bells",
+          "jp": "ユキノソナタ",
+          "kr": "순백의 악장"
+        },
+        "soldItemId": 408404,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#408404",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5521,
+        "shopName": {
+          "chs": "纯白乐章",
+          "chs_t": "純白樂章",
+          "en": "Song of the Bells",
+          "jp": "ユキノソナタ",
+          "kr": "순백의 악장"
+        },
+        "soldItemId": 403207,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#403207",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5522,
+        "shopName": {
+          "chs": "雪间春信",
+          "chs_t": "雪間春信",
+          "en": "Snowkissed Tidings",
+          "jp": "雪間の春兆",
+          "kr": "흰 눈 사이의 봄편지"
+        },
+        "soldItemId": 402505,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#402505",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
+        "count": 880,
+        "shopId": 5523,
+        "shopName": {
+          "chs": "纯白乐章",
+          "chs_t": "純白樂章",
+          "en": "Song of the Bells",
+          "jp": "ユキノソナタ",
+          "kr": "순백의 악장"
+        },
+        "soldItemId": 403905,
+        "soldItemName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "#403905",
+          "jp": "",
+          "kr": ""
+        }
+      },
+      {
         "count": 600,
         "shopId": 6002,
         "shopName": {
@@ -12322,6 +12569,25 @@
           "jp": "風車と花畑",
           "kr": "꽃밭의 풍차"
         }
+      },
+      {
+        "count": 600,
+        "shopId": 6015,
+        "shopName": {
+          "chs": "星海彼端",
+          "chs_t": "星海彼端",
+          "en": "Beyond the Blue",
+          "jp": "星の海の彼方",
+          "kr": "은하의 저편"
+        },
+        "soldItemId": 30700011,
+        "soldItemName": {
+          "chs": "星海彼端",
+          "chs_t": "星海彼端",
+          "en": "Beyond the Blue",
+          "jp": "星の海の彼方",
+          "kr": "은하의 저편"
+        }
       }
     ],
     "sort": 100004,
@@ -12367,7 +12633,94 @@
       "packageContainers": 0,
       "packageContents": 0,
       "shopListings": 0,
-      "shopPricing": 504,
+      "shopPricing": 518,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 0,
+    "categoryLabel": "Currencies",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 100005,
+    "isTitleDefinition": false,
+    "isUnique": 0,
+    "kind": "currency",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 100005,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "信仰",
+        "chs_t": "信仰",
+        "en": "Faith",
+        "jp": "信仰",
+        "kr": "신앙"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
       "sourceLimits": 0
     }
   },
@@ -13762,7 +14115,7 @@
       "funcDescription": {
         "chs": "用来进行一次寻觅",
         "chs_t": "可以用來進行一次尋覓。",
-        "en": "Use it to perform a free summon for once.",
+        "en": "Use it to perform a free summon once.",
         "jp": "使用すると1回祈願ができる。",
         "kr": "사용하면 기원을 1회 할 수 있다."
       },
@@ -15308,6 +15661,28 @@
           "kr": "위벨"
         },
         "count": 75
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 75
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 75
       }
     ],
     "characterMaterialUsage": [
@@ -16718,6 +17093,28 @@
           "kr": "위벨"
         },
         "count": 10
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 10
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 10
       }
     ],
     "composeUsage": [],
@@ -17083,8 +17480,8 @@
     },
     "type": 0,
     "usageCounts": {
-      "characterExchangeUsage": 128,
-      "characterMaterialUsage": 128,
+      "characterExchangeUsage": 130,
+      "characterMaterialUsage": 130,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -19101,6 +19498,28 @@
           "kr": "위벨"
         },
         "count": 100
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 100
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 100
       }
     ],
     "composeUsage": [],
@@ -19258,7 +19677,7 @@
     "type": 0,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 128,
+      "characterMaterialUsage": 130,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -19791,6 +20210,17 @@
           "kr": "슈타르크"
         },
         "count": 10
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 10
       }
     ],
     "composeUsage": [],
@@ -20095,7 +20525,7 @@
     "type": 0,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 37,
+      "characterMaterialUsage": 38,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -20865,6 +21295,25 @@
           "jp": "春宵の夜市 -2026",
           "kr": "소란스러운 봄밤 나들이-2026"
         }
+      },
+      {
+        "count": 8,
+        "shopId": 9085,
+        "shopName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "",
+          "jp": "",
+          "kr": ""
+        },
+        "soldItemId": 307499,
+        "soldItemName": {
+          "chs": "纸间奇境-2026",
+          "chs_t": "紙間奇境-2026",
+          "en": "A Kingdom Tucked Away (2026)",
+          "jp": "絵本の中のワンダーランド -2026",
+          "kr": "동화 속 왕국-2026"
+        }
       }
     ],
     "sort": 12,
@@ -20910,7 +21359,7 @@
       "packageContainers": 0,
       "packageContents": 0,
       "shopListings": 1,
-      "shopPricing": 10,
+      "shopPricing": 11,
       "sourceLimits": 0
     }
   },
@@ -21405,6 +21854,17 @@
           "kr": "슈타르크"
         },
         "count": 10
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 10
       }
     ],
     "composeUsage": [],
@@ -21653,6 +22113,25 @@
           "jp": "夜を照らす水光 -2026",
           "kr": "실내에 일렁이는 빛-2026"
         }
+      },
+      {
+        "count": 8,
+        "shopId": 9086,
+        "shopName": {
+          "chs": "",
+          "chs_t": "",
+          "en": "",
+          "jp": "",
+          "kr": ""
+        },
+        "soldItemId": 307500,
+        "soldItemName": {
+          "chs": "暖意悠时-2026",
+          "chs_t": "暖意悠時-2026",
+          "en": "Blossom Springs (2026)",
+          "jp": "ぬくもりのひととき -2026",
+          "kr": "따뜻함이 흐르는 때-2026"
+        }
       }
     ],
     "sort": 13,
@@ -21690,7 +22169,7 @@
     "type": 0,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 35,
+      "characterMaterialUsage": 36,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -21698,7 +22177,7 @@
       "packageContainers": 0,
       "packageContents": 0,
       "shopListings": 1,
-      "shopPricing": 10,
+      "shopPricing": 11,
       "sourceLimits": 0
     }
   },
@@ -24375,6 +24854,17 @@
           "kr": "프리렌"
         },
         "count": 10
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 10
       }
     ],
     "composeUsage": [],
@@ -24660,7 +25150,7 @@
     "type": 0,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 28,
+      "characterMaterialUsage": 29,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -25112,6 +25602,17 @@
           "kr": "프리렌"
         },
         "count": 10
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 10
       }
     ],
     "composeUsage": [],
@@ -25397,7 +25898,7 @@
     "type": 0,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 30,
+      "characterMaterialUsage": 31,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -25721,7 +26222,7 @@
       "description": {
         "chs": "轻库娘为社刊发表写的小说，封面与内文无关。",
         "chs_t": "輕庫娘為社刊發表寫的小說，封面與內文無關。",
-        "en": "Written by Keikumusume, the novel is published on school literature club’s magazine. Just you know, the cover has nothing to do with its actual content.",
+        "en": "Written by Keikumusume, the novel is published on school literature club's magazine. Just you know, the cover has nothing to do with its actual content.",
         "jp": "軽庫娘が部誌の為に書いたラノベ、表紙と内容は無関係。",
         "kr": "케이쿠무스메가 부활동으로 쓴 가벼운 소설, 표지와 내용은 무관."
       },
@@ -27343,6 +27844,17 @@
           "kr": "아스나"
         },
         "count": 5
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 5
       }
     ],
     "composeUsage": [],
@@ -27437,7 +27949,7 @@
     "type": 3,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 21,
+      "characterMaterialUsage": 22,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -27832,6 +28344,17 @@
           "kr": "호쿠라쿠"
         },
         "count": 5
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 5
       }
     ],
     "composeUsage": [],
@@ -27926,7 +28449,7 @@
     "type": 4,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 13,
+      "characterMaterialUsage": 14,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -30119,7 +30642,7 @@
       "description": {
         "chs": "Godiwa情人节限定巧克力礼盒，每一颗都隐藏着一个关于爱情的小秘密。",
         "chs_t": "Godiwa情人節限定巧克力禮盒，每一顆都隱藏著一個關於愛情的小秘密。",
-        "en": "Valentine's Daylimited chocolate gift box - Godiwa, each box hides a little secret about love.",
+        "en": "Valentine's Day limited chocolate gift box - Godiwa, each box hides a little secret about love.",
         "jp": "バレンタインデー限定チョコレートセット。一粒ごとに異なる秘密の味が楽しめる。愛情たっぷり。",
         "kr": "발렌타인데이 한정 초콜릿 세트, 한 알마다 각각 다른 숨겨진 맛을 즐길 수 있다."
       },
@@ -31402,6 +31925,17 @@
           "kr": "아스나"
         },
         "count": 1
+      },
+      {
+        "characterId": 20000132,
+        "characterName": {
+          "chs": "阿南刻",
+          "chs_t": "阿南刻",
+          "en": "Ananke",
+          "jp": "アナンケー",
+          "kr": "아난케"
+        },
+        "count": 1
       }
     ],
     "composeUsage": [],
@@ -31463,7 +31997,7 @@
     "type": 3,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 21,
+      "characterMaterialUsage": 22,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -31732,6 +32266,17 @@
           "kr": "호쿠라쿠"
         },
         "count": 1
+      },
+      {
+        "characterId": 20000133,
+        "characterName": {
+          "chs": "狛良",
+          "chs_t": "狛良",
+          "en": "Tsukasa",
+          "jp": "狛良",
+          "kr": "코마 츠카사"
+        },
+        "count": 1
       }
     ],
     "composeUsage": [],
@@ -31793,7 +32338,7 @@
     "type": 4,
     "usageCounts": {
       "characterExchangeUsage": 0,
-      "characterMaterialUsage": 13,
+      "characterMaterialUsage": 14,
       "composeUsage": 0,
       "exchangeReceive": 0,
       "exchangeSpend": 0,
@@ -33221,7 +33766,7 @@
       "name": {
         "chs": "旅人福袋(已过期)",
         "chs_t": "旅人福袋(已過期)",
-        "en": "Traveler's Bag(expired)",
+        "en": "Traveler's Bag (expired)",
         "jp": "旅人の福袋(期限切れ)",
         "kr": "여행자의 복주머니"
       }
@@ -33308,7 +33853,7 @@
       "name": {
         "chs": "贵人福袋(已过期)",
         "chs_t": "貴人福袋(已過期)",
-        "en": "Fortune Bag(expired)",
+        "en": "Fortune Bag (expired)",
         "jp": "貴族の福袋(期限切れ)",
         "kr": "귀족의 복주머니"
       }
@@ -33395,7 +33940,7 @@
       "name": {
         "chs": "贤人福袋(已过期)",
         "chs_t": "賢人福袋(已過期)",
-        "en": "Sage's Bag(expired)",
+        "en": "Sage's Bag (expired)",
         "jp": "賢者の福袋(期限切れ)",
         "kr": "현자의 복주머니"
       }
@@ -33482,7 +34027,7 @@
       "name": {
         "chs": "圣人福袋(已过期)",
         "chs_t": "聖人福袋(已過期)",
-        "en": "Saint's Bag(expired)",
+        "en": "Saint's Bag (expired)",
         "jp": "聖人の福袋(期限切れ)",
         "kr": "성자의 복주머니"
       }
@@ -36502,7 +37047,7 @@
       "name": {
         "chs": "真剑胜负",
         "chs_t": "真劍勝負",
-        "en": "“Serious Game”",
+        "en": "Serious Game",
         "jp": "『真剣勝負』",
         "kr": "진검승부"
       }
@@ -36594,7 +37139,7 @@
       "name": {
         "chs": "激斗",
         "chs_t": "激鬥",
-        "en": "“Intensive Battle”",
+        "en": "Intensive Battle",
         "jp": "『激闘』",
         "kr": "격전"
       }
@@ -37584,7 +38129,7 @@
       "name": {
         "chs": "立直-叮～",
         "chs_t": "立直-叮～",
-        "en": "Riichi - \"Beep\"!",
+        "en": "Riichi - Beep!",
         "jp": "立直演出：ドットコイン",
         "kr": "리치 연출: 도트코인"
       }
@@ -38433,7 +38978,7 @@
       "description": {
         "chs": "“才没有第二根半价喵！”面对众人的询价，某喵如是说道。",
         "chs_t": "「才沒有第二根半價喵！」面對眾人的詢問價格，某喵如是說道。",
-        "en": "\"Buy one get one free? No, nyaa!\" someone roared that right to everyone’s face.",
+        "en": "\"Buy one get one free? No, nyaa!\" someone roared that right to everyone's face.",
         "jp": "とある猫が言った。「二本目はないにゃ！」",
         "kr": "어떤 고양이가 말했다. \"두 개는 없다냥!\""
       },
@@ -38546,7 +39091,7 @@
       "name": {
         "chs": "出阵",
         "chs_t": "出陣",
-        "en": "“Charge”",
+        "en": "Charge",
         "jp": "『出陣』",
         "kr": "출진"
       }
@@ -38638,7 +39183,7 @@
       "name": {
         "chs": "一触即发",
         "chs_t": "一觸即發",
-        "en": "“On the Edge”",
+        "en": "On the Edge",
         "jp": "『一触即発』",
         "kr": "일촉즉발"
       }
@@ -38730,7 +39275,7 @@
       "name": {
         "chs": "真剑胜负8bit ver",
         "chs_t": "真劍勝負8bit ver",
-        "en": "“Serious Game - 8bit version”",
+        "en": "Serious Game - 8-Bit Version",
         "jp": "『真剣勝負 - 8bit version』",
         "kr": "진검승부 - 8bit 버전"
       }
@@ -38801,7 +39346,7 @@
       "description": {
         "chs": "立直音乐 所向披靡。风萧尘起草木倾，立直一出，所向披靡。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "立直音樂 所向披靡。風蕭塵起草木傾，立直一出，所向披靡。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The wind blows and the trees follow. When Riichi is declared, you're invincible.(Event limited, will be unobtainable after the end of event)",
+        "en": "The wind blows and the trees follow. When Riichi is declared, you're invincible. (Event limited, will be unobtainable after the end of event)",
         "jp": "その立直は天下無敵なり",
         "kr": "바람은 잠잠하고 초목은 기울어졌으니, 리치로 승승장구하는구나."
       },
@@ -38822,7 +39367,7 @@
       "name": {
         "chs": "所向披靡",
         "chs_t": "所向披靡",
-        "en": "\"Invincible\"",
+        "en": "Invincible",
         "jp": "『豪勇無双』",
         "kr": "승승장구"
       }
@@ -38893,7 +39438,7 @@
       "description": {
         "chs": "立直音乐 炽热时刻。立直时的帅气姿态，正如夏日阳光下斩灭宿敌的热血主角。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "立直音樂 熾熱時刻。立直時的帥氣姿態，正如夏日陽光下斬滅宿敵的熱血主角。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The cool posture at the moment of declaring Riichi, is just like the hot-blooded protagonist vanquishing foes under the summer sun.(Event limited, will be unobtainable after the end of event)",
+        "en": "The cool posture at the moment of declaring Riichi, is just like the hot-blooded protagonist vanquishing foes under the summer sun. (Event limited, will be unobtainable after the end of event)",
         "jp": "颯爽と立直するその姿……君こそ弱きを助け強きを挫く、猛烈に熱血している主人公だ！",
         "kr": "리치 선언을 하며 잡는 멋진 포즈는 뜨거운 여름 태양 아래 적을 해치운 정열의 주인공과 같다. (이벤트 기간 중에만 획득 가능)"
       },
@@ -38914,7 +39459,7 @@
       "name": {
         "chs": "炽热时刻",
         "chs_t": "熾熱時刻",
-        "en": "\"Blazing Moment\"",
+        "en": "Blazing Moment",
         "jp": "『灼熱の刻』",
         "kr": "뜨거운 순간"
       }
@@ -39006,7 +39551,7 @@
       "name": {
         "chs": "胜途",
         "chs_t": "勝途",
-        "en": "\"Path to Victory\"",
+        "en": "Path to Victory",
         "jp": "『勝利への道』",
         "kr": "승리의 길"
       }
@@ -39098,7 +39643,7 @@
       "name": {
         "chs": "凌云",
         "chs_t": "凌雲",
-        "en": "\"Over the Clouds\"",
+        "en": "Over the Clouds",
         "jp": "『凌雲の志』",
         "kr": "높은 구름"
       }
@@ -39190,7 +39735,7 @@
       "name": {
         "chs": "锦绣梦",
         "chs_t": "錦繡夢",
-        "en": "\"Splendid Dreams\"",
+        "en": "Splendid Dreams",
         "jp": "『錦繍の夢』",
         "kr": "찬란한 꿈"
       }
@@ -39261,7 +39806,7 @@
       "description": {
         "chs": "立直音乐 处变不惊。以不变应万变，即是立直的本意。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "立直音樂 處變不驚。以不變應萬變，即是立直的本意。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Respond to change with constancy, that's the true spirit of Riichi.(Event limited, will be unobtainable after the end of event)",
+        "en": "Respond to change with constancy, that's the true spirit of Riichi. (Event limited, will be unobtainable after the end of event)",
         "jp": "不変をもって万変に応ず、これぞ立直の極意。",
         "kr": "불변으로 변화를 대하는 것, 그것이 리치의 근본.(이벤트 기간 중에만 획득 가능)"
       },
@@ -39282,7 +39827,7 @@
       "name": {
         "chs": "处变不惊",
         "chs_t": "處變不驚",
-        "en": "\"Immovable Calm\"",
+        "en": "Immovable Calm",
         "jp": "『千変不動』",
         "kr": "고요"
       }
@@ -39374,7 +39919,7 @@
       "name": {
         "chs": "舞之序曲",
         "chs_t": "舞之序曲",
-        "en": "\"Dancing Overture\"",
+        "en": "Dancing Overture",
         "jp": "『蝶の舞のための序曲』",
         "kr": "춤의 서곡"
       }
@@ -39466,7 +40011,7 @@
       "name": {
         "chs": "势如破竹",
         "chs_t": "勢如破竹",
-        "en": "\"Like Splitting Bamboo\"",
+        "en": "Like Splitting Bamboo",
         "jp": "『破竹の勢い』",
         "kr": "파죽지세"
       }
@@ -39650,7 +40195,7 @@
       "name": {
         "chs": "名扬四海",
         "chs_t": "名揚四海",
-        "en": "\"Acclaimed Far and Wide\"",
+        "en": "Acclaimed Far and Wide",
         "jp": "『四海巧名』",
         "kr": "명진사해"
       }
@@ -41379,7 +41924,7 @@
       "description": {
         "chs": "二月枝头微风暖，缃梅绽开满庭芳。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "二月枝頭微風暖，緗梅綻開滿庭芳。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "A gentle breeze blow past the trees in February, the plum blossoms in the garden enrich the scenery. (Event limited, will be unobtainable after the end of event)",
+        "en": "A gentle breeze blows past the trees in February, the plum blossoms in the garden enrich the scenery. (Event limited, will be unobtainable after the end of event)",
         "jp": "二月の枝頭微風暖かく、緗梅綻び開き満庭芳し。",
         "kr": "2월의 산들바람이 가지를 스치니, 매화가 정원에 가득 피어나네."
       },
@@ -42249,7 +42794,7 @@
       "description": {
         "chs": "弱者，注定会放铳，多吃糖也不会改变。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "弱者，註定會放銃，多吃糖也不會改變。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The weak are destined to deal in, regardless of how much candy they consume.(Event limited, will be unobtainable after the end of event)",
+        "en": "The weak are destined to deal in, regardless of how much candy they consume. (Event limited, will be unobtainable after the end of event)",
         "jp": "つまりこれは…ジャック・オー・いたずら？",
         "kr": "약자는 쏘이기 마련. 사탕을 많이 먹어도 이건 변하지 않는다."
       },
@@ -42336,7 +42881,7 @@
       "description": {
         "chs": "从这一刻开始，一切由我主宰。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "從這一刻開始，一切由我主宰。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "From this moment on, the game is mine.(Event limited, will be unobtainable after the end of event)",
+        "en": "From this moment on, the game is mine. (Event limited, will be unobtainable after the end of event)",
         "jp": "これより、全ては我に従え。",
         "kr": "이 순간부터 모든 건 내가 주관한다.(이벤트 기간 중에만 획득 가능)"
       },
@@ -42945,7 +43490,7 @@
       "description": {
         "chs": "在确认猎物无法逃脱后，深海的顶级掠食者露出自己的利齿……(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "在確認獵物無法逃脫後，深海的頂級掠食者露出自己的利齒……(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Once the prey is cornered, the deep's ultimate hunter reveals its deadly grin.(Event limited, will be unobtainable after the end of event)",
+        "en": "Once the prey is cornered, the deep's ultimate hunter reveals its deadly grin. (Event limited, will be unobtainable after the end of event)",
         "jp": "狙いを定め、海の王は牙を剥く。",
         "kr": "사냥감이 도망칠 수 없다는 것을 확인한 뒤, 심해의 포식자는 이빨을 드러냈다."
       },
@@ -43032,7 +43577,7 @@
       "description": {
         "chs": "两笔染牌山，一点破玄机。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "兩筆染牌山，一點破玄機。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Two strokes darken the wall; one dot shatters the seal.(Event limited, will be unobtainable after the end of event)",
+        "en": "Two strokes darken the wall; one dot shatters the seal. (Event limited, will be unobtainable after the end of event)",
         "jp": "二筆にて牌山を染め、一点にて奸計を破る。",
         "kr": "두 획으로 흐름을 잡고, 한 점으로 승부를 낸다."
       },
@@ -43119,7 +43664,7 @@
       "description": {
         "chs": "双鲤报喜，金鳞呈祥。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "雙鯉報喜，金鱗呈祥。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "As twin koi leap in a flash of gold, good fortune appears.(Event limited, will be unobtainable after the end of event)",
+        "en": "As twin koi leap in a flash of gold, good fortune appears. (Event limited, will be unobtainable after the end of event)",
         "jp": "河泳ぐ かくもめでたき 金の鯉 跳ねて告ぐるは 勝利の報せ",
         "kr": "황금 비단잉어 한 쌍이 기쁨을 전하고, 행운을 가져다 준다."
       },
@@ -43404,6 +43949,93 @@
         "en": "Winning - Art Attack",
         "jp": "和了演出：カラーの大爆発",
         "kr": "화료 연출: 영감 대폭주"
+      }
+    },
+    "type": 1,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/effect_hupai/ron_26dongri/pic/common/ron_26dongri.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Winning Effects",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30520016,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 3043,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "璀璨星辰自天际降临，这一瞬，便是你胜利的高光时刻！(当期活动限定，活动结束后将从卡池中下架)",
+        "chs_t": "璀璨星辰自天際降臨，這一瞬，便是你勝利的高光時刻！(當期活動限定，活動結束後將從卡池中下架)",
+        "en": "Who needs a spotlight when you've got this much sparkle?",
+        "jp": "煌めく星々が、空から舞い降りる……\n今こそ、最も輝く瞬間！",
+        "kr": "찬란한 별들이 하늘에서 강림한다. 그 순간, 당신의 승리가 가장 빛나는 때이다."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、和了時の演出を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+        "kr": "장식품 화면에서 화료 연출을 변경할 수 있다."
+      },
+      "name": {
+        "chs": "和牌-星至一瞬",
+        "chs_t": "和牌-星至一瞬",
+        "en": "Winning - Cue the Starlight",
+        "jp": "和了演出：星の瞬き",
+        "kr": "화료 연출: 별이 닿는 순간"
       }
     },
     "type": 1,
@@ -45294,7 +45926,7 @@
       "description": {
         "chs": "一颗超级智能的质子计算机已经发射到本场对局，立直确认，一发准备！(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "一顆超級智慧的質子電腦已經發射到本場對局，立直確認，一發準備！(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "A super intelligent quantum computer has entered the battlefield, Riichi confirmed, Ippatsu ready to go!(Event limited, will be unobtainable after the end of event)",
+        "en": "A super intelligent quantum computer has entered the battlefield, Riichi confirmed, Ippatsu ready to go! (Event limited, will be unobtainable after the end of event)",
         "jp": "ただいま最先端量子コンピューターが本対局に向けて発射されました。速やかに立直一発に備えてください。",
         "kr": "엄청난 지능의 컴퓨터가 이번 대국에 발사되었습니다, 즉시 확인, 준비 완료!"
       },
@@ -45381,7 +46013,7 @@
       "description": {
         "chs": "忍法，宣战之术！(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "忍法，宣戰之術！(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Ninpo, the war-declaring technique!(Event limited, will be unobtainable after the end of event)",
+        "en": "Ninpo, the war-declaring technique! (Event limited, will be unobtainable after the end of event)",
         "jp": "忍法！逃げと見せかけて攻めの術！",
         "kr": "인법, 전쟁 선포의 기술!"
       },
@@ -45816,7 +46448,7 @@
       "description": {
         "chs": "牌桌上的灭亡之路，有时候短得超乎想象。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "牌桌上的滅亡之路，有時候短得超乎想像。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The path of doom on the mahjong table is sometimes shorter than one imagines.(Event limited, will be unobtainable after the end of event)",
+        "en": "The path of doom on the mahjong table is sometimes shorter than one imagines. (Event limited, will be unobtainable after the end of event)",
         "jp": "一局の終わりは、時に想像以上に早く訪れる。",
         "kr": "작탁 위 멸망의 길은 때때로 상상보다 훨씬 짧기도 하다."
       },
@@ -45903,7 +46535,7 @@
       "description": {
         "chs": "谨以此牌，赠你满目星河。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "謹以此牌，贈你滿目星河。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "With this tile, I gift you a galaxy of stars.(Event limited, will be unobtainable after the end of event)",
+        "en": "With this tile, I gift you a galaxy of stars. (Event limited, will be unobtainable after the end of event)",
         "jp": "この牌で君に銀河をプレゼント。",
         "kr": "이 패로 당신 눈에 은하수가 가득 담긴다.(이벤트 기간 중에만 획득 가능)"
       },
@@ -46512,7 +47144,7 @@
       "description": {
         "chs": "看到鱼鳍的那一刻，胜负已分！(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "看到魚鰭的那一刻，勝負已分！(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "See that fin? The fight's already over.(Event limited, will be unobtainable after the end of event)",
+        "en": "See that fin? The fight's already over. (Event limited, will be unobtainable after the end of event)",
         "jp": "背ビレが目に入った時から、既に勝負はついていた。",
         "kr": "그 지느러미를 본 순간, 승부는 이미 결정됐다!"
       },
@@ -46599,7 +47231,7 @@
       "description": {
         "chs": "笔走龙蛇动，墨涌风云生。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "筆走龍蛇動，墨湧風雲生。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The brush leaps, and ink storms to life.(Event limited, will be unobtainable after the end of event)",
+        "en": "The brush leaps, and ink storms to life. (Event limited, will be unobtainable after the end of event)",
         "jp": "筆走りて龍蛇舞い、墨湧きて風雲生ず。",
         "kr": "기세 있는 붓놀림에, 강렬한 기운이 펼쳐진다."
       },
@@ -46686,7 +47318,7 @@
       "description": {
         "chs": "荷间双鲤戏清涟，牌局佳势已当前。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "荷間雙鯉戲清漣，牌局佳勢已當前。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "As twin koi play in a clear lotus pond, victory draws near.(Event limited, will be unobtainable after the end of event)",
+        "en": "As twin koi play in a clear lotus pond, victory draws near. (Event limited, will be unobtainable after the end of event)",
         "jp": "はちす揺れ 波と戯る 錦鯉 登り行けるは 勝利の兆し",
         "kr": "연꽃 사이로 비단잉어 한 쌍이 장난스럽게 유영하고, 국의 형세는 이미 청명하다."
       },
@@ -46971,6 +47603,93 @@
         "en": "Riichi - Tile-Dye",
         "jp": "立直演出：カラーの一撃",
         "kr": "리치 연출: 컬러컬러"
+      }
+    },
+    "type": 2,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/effect_lizhi/effect_liqi_26dongri/pic/common/effect_liqi_26dongri.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Riichi Effects",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30530016,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 4043,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "银白星芒划破夜空，将为你的胜利开路！(当期活动限定，活动结束后将从卡池中下架)",
+        "chs_t": "銀白星芒劃破夜空，將為你的勝利開路！(當期活動限定，活動結束後將從卡池中下架)",
+        "en": "Catch that silver streak before it disappears into the night.",
+        "jp": "白銀の光が夜空を駆け、勝利への道を切り開く！",
+        "kr": "하얗게 빛나는 별빛이 밤하늘을 가르며, 승리를 향한 길을 열어준다!"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、立直時の演出を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+        "kr": "장식품 화면에서 리치 연출을 변경할 수 있다."
+      },
+      "name": {
+        "chs": "立直-破空星芒",
+        "chs_t": "立直-破空星芒",
+        "en": "Riichi - Make a Wish",
+        "jp": "立直演出：空を駆ける光",
+        "kr": "리치 연출: 하늘을 가르는 별빛"
       }
     },
     "type": 2,
@@ -48895,6 +49614,93 @@
         "en": "Portrait Frame - Everflame Guard",
         "jp": "熾焔の駿馬のフレーム",
         "kr": "프로필 테두리 - 화염의 수호"
+      }
+    },
+    "type": 5,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/head_frame/headframe_26dongri/pic/common/headframe_26dongri.png",
+      "loadingImage": "",
+      "portraitFrame": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/head_frame/headframe_26dongri/icon/common/headframe_26dongri.png",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Portrait Frames",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30550050,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 1,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 5096,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "叮叮当，叮叮当！冬日的祝福已送达～(当期活动限定，活动结束后将从卡池中下架)",
+        "chs_t": "叮叮當，叮叮當！ 冬日的祝福已送達~(當期活動限定，活動結束後將從卡池中下架)",
+        "en": "All the perks of the hat. None of the chimney duty.",
+        "jp": "リンリンリン！\n冬の祝福のお届けで〜す！",
+        "kr": "딸랑, 딸랑! 겨울의 축복이 전해진다~"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、アイコンフレームを変更できる。",
+        "kr": "장식품 화면에서 프로필 테두리 변경 가능."
+      },
+      "name": {
+        "chs": "头像框-圣诞绒帽",
+        "chs_t": "頭像框-聖誕絨帽",
+        "en": "Portrait Frame - Santa's Cozy Hat",
+        "jp": "聖誕祭のフレーム",
+        "kr": "프로필 테두리 - 산타 털모자"
       }
     },
     "type": 5,
@@ -57591,97 +58397,6 @@
   {
     "assets": {
       "background": "",
-      "icon": {
-        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei_item.png",
-        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei_item.png",
-        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei_item.png"
-      },
-      "loadingImage": "",
-      "portraitFrame": "",
-      "tablecloth": "",
-      "tile": "",
-      "titleArt": ""
-    },
-    "audio": null,
-    "canSell": 0,
-    "category": 7,
-    "categoryLabel": "Titles",
-    "characterExchangeUsage": [],
-    "characterMaterialUsage": [],
-    "composeUsage": [],
-    "exchangeReceive": [],
-    "exchangeSpend": [],
-    "func": "",
-    "id": 30557076,
-    "isTitleDefinition": false,
-    "isUnique": 1,
-    "kind": "item",
-    "mallListings": [],
-    "maxStack": 0,
-    "packageContainers": [],
-    "packageContents": [],
-    "profile": {
-      "access": "",
-      "accessInfo": 0,
-      "crossView": 0,
-      "databaseCache": 0,
-      "itemExpire": "2027-12-01 05:00:00",
-      "regionLimit": 0,
-      "sellRewardCount": 0,
-      "sellRewardId": 0
-    },
-    "shopListings": [],
-    "shopPricing": [],
-    "sort": 6095,
-    "sourceLimits": [],
-    "text": {
-      "description": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "expireDescription": {
-        "chs": "2027-12-01 05:00:00",
-        "chs_t": "2027-12-01 05:00:00",
-        "en": "2027-12-01 05:00:00",
-        "jp": "2027-12-01 05:00:00",
-        "kr": "2027-12-01 05:00:00"
-      },
-      "funcDescription": {
-        "chs": "赠予金古杯赛事冠军",
-        "chs_t": "贈予金古盃賽事冠軍",
-        "en": "贈予金古盃賽事冠軍",
-        "jp": "贈予金古盃賽事冠軍",
-        "kr": "贈予金古盃賽事冠軍"
-      },
-      "name": {
-        "chs": "金古神手",
-        "chs_t": "金古神手",
-        "en": "金古神手",
-        "jp": "金古神手",
-        "kr": "金古神手"
-      }
-    },
-    "type": 11,
-    "usageCounts": {
-      "characterExchangeUsage": 0,
-      "characterMaterialUsage": 0,
-      "composeUsage": 0,
-      "exchangeReceive": 0,
-      "exchangeSpend": 0,
-      "mallListings": 0,
-      "packageContainers": 0,
-      "packageContents": 0,
-      "shopListings": 0,
-      "shopPricing": 0,
-      "sourceLimits": 0
-    }
-  },
-  {
-    "assets": {
-      "background": "",
       "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/mjwg/pic/common/mjwg_item.png",
       "loadingImage": "",
       "portraitFrame": "",
@@ -57749,97 +58464,6 @@
         "en": "Team REGULUS",
         "jp": "チームレグルス",
         "kr": "Team REGULUS"
-      }
-    },
-    "type": 11,
-    "usageCounts": {
-      "characterExchangeUsage": 0,
-      "characterMaterialUsage": 0,
-      "composeUsage": 0,
-      "exchangeReceive": 0,
-      "exchangeSpend": 0,
-      "mallListings": 0,
-      "packageContainers": 0,
-      "packageContents": 0,
-      "shopListings": 0,
-      "shopPricing": 0,
-      "sourceLimits": 0
-    }
-  },
-  {
-    "assets": {
-      "background": "",
-      "icon": {
-        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/chs/26mjqnw2_item.png",
-        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/chs_t/26mjqnw2_item.png",
-        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/en_chs_t/26mjqnw2_item.png"
-      },
-      "loadingImage": "",
-      "portraitFrame": "",
-      "tablecloth": "",
-      "tile": "",
-      "titleArt": ""
-    },
-    "audio": null,
-    "canSell": 0,
-    "category": 7,
-    "categoryLabel": "Titles",
-    "characterExchangeUsage": [],
-    "characterMaterialUsage": [],
-    "composeUsage": [],
-    "exchangeReceive": [],
-    "exchangeSpend": [],
-    "func": "",
-    "id": 30557079,
-    "isTitleDefinition": false,
-    "isUnique": 1,
-    "kind": "item",
-    "mallListings": [],
-    "maxStack": 0,
-    "packageContainers": [],
-    "packageContents": [],
-    "profile": {
-      "access": "",
-      "accessInfo": 0,
-      "crossView": 0,
-      "databaseCache": 0,
-      "itemExpire": "2027-12-01 00:00:00",
-      "regionLimit": 0,
-      "sellRewardCount": 0,
-      "sellRewardId": 0
-    },
-    "shopListings": [],
-    "shopPricing": [],
-    "sort": 6096,
-    "sourceLimits": [],
-    "text": {
-      "description": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "expireDescription": {
-        "chs": "2027-12-01 00:00:00",
-        "chs_t": "2027-12-01 00:00:00",
-        "en": "2027-12-01 00:00:00",
-        "jp": "2027-12-01 00:00:00",
-        "kr": "2027-12-01 00:00:00"
-      },
-      "funcDescription": {
-        "chs": "赠与哔哩哔哩【麻将全能王】活动赛冠军",
-        "chs_t": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
-        "en": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
-        "jp": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
-        "kr": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍"
-      },
-      "name": {
-        "chs": "麻将全能王S2",
-        "chs_t": "麻將全能王S2",
-        "en": "麻將全能王S2",
-        "jp": "麻將全能王S2",
-        "kr": "麻將全能王S2"
       }
     },
     "type": 11,
@@ -57953,7 +58577,9 @@
     "assets": {
       "background": "",
       "icon": {
-        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26syzqz/pic/jp/26syzqz_item.png"
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei_item.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei_item.png"
       },
       "loadingImage": "",
       "portraitFrame": "",
@@ -57971,7 +58597,7 @@
     "exchangeReceive": [],
     "exchangeSpend": [],
     "func": "",
-    "id": 30557080,
+    "id": 30557076,
     "isTitleDefinition": false,
     "isUnique": 1,
     "kind": "item",
@@ -57991,95 +58617,6 @@
     },
     "shopListings": [],
     "shopPricing": [],
-    "sort": 6097,
-    "sourceLimits": [],
-    "text": {
-      "description": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "expireDescription": {
-        "chs": "2027年12月1日まで",
-        "chs_t": "2027年12月1日まで",
-        "en": "2027年12月1日まで",
-        "jp": "2027年12月1日まで",
-        "kr": "2027年12月1日まで"
-      },
-      "funcDescription": {
-        "chs": "「声優最強戦2026」優勝記念称号",
-        "chs_t": "「声優最強戦2026」優勝記念称号",
-        "en": "「声優最強戦2026」優勝記念称号",
-        "jp": "「声優最強戦2026」優勝記念称号",
-        "kr": "「声優最強戦2026」優勝記念称号"
-      },
-      "name": {
-        "chs": "声優最強戦2026",
-        "chs_t": "声優最強戦2026",
-        "en": "声優最強戦2026",
-        "jp": "声優最強戦2026",
-        "kr": "声優最強戦2026"
-      }
-    },
-    "type": 11,
-    "usageCounts": {
-      "characterExchangeUsage": 0,
-      "characterMaterialUsage": 0,
-      "composeUsage": 0,
-      "exchangeReceive": 0,
-      "exchangeSpend": 0,
-      "mallListings": 0,
-      "packageContainers": 0,
-      "packageContents": 0,
-      "shopListings": 0,
-      "shopPricing": 0,
-      "sourceLimits": 0
-    }
-  },
-  {
-    "assets": {
-      "background": "",
-      "icon": {
-        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/2301hfz/pic/jp/2301hfz_item.png"
-      },
-      "loadingImage": "",
-      "portraitFrame": "",
-      "tablecloth": "",
-      "tile": "",
-      "titleArt": ""
-    },
-    "audio": null,
-    "canSell": 0,
-    "category": 7,
-    "categoryLabel": "Titles",
-    "characterExchangeUsage": [],
-    "characterMaterialUsage": [],
-    "composeUsage": [],
-    "exchangeReceive": [],
-    "exchangeSpend": [],
-    "func": "",
-    "id": 30557081,
-    "isTitleDefinition": false,
-    "isUnique": 1,
-    "kind": "item",
-    "mallListings": [],
-    "maxStack": 0,
-    "packageContainers": [],
-    "packageContents": [],
-    "profile": {
-      "access": "",
-      "accessInfo": 0,
-      "crossView": 0,
-      "databaseCache": 0,
-      "itemExpire": "2028-01-01 05:00:00",
-      "regionLimit": 0,
-      "sellRewardCount": 0,
-      "sellRewardId": 0
-    },
-    "shopListings": [],
-    "shopPricing": [],
     "sort": 6098,
     "sourceLimits": [],
     "text": {
@@ -58091,25 +58628,25 @@
         "kr": ""
       },
       "expireDescription": {
-        "chs": "2028年1月1日まで",
-        "chs_t": "2028年1月1日まで",
-        "en": "2028年1月1日まで",
-        "jp": "2028年1月1日まで",
-        "kr": "2028年1月1日まで"
+        "chs": "2027-12-01 05:00:00",
+        "chs_t": "2027-12-01 05:00:00",
+        "en": "2027-12-01 05:00:00",
+        "jp": "2027-12-01 05:00:00",
+        "kr": "2027-12-01 05:00:00"
       },
       "funcDescription": {
-        "chs": "「華風戦」優勝賞品",
-        "chs_t": "「華風戦」優勝賞品",
-        "en": "「華風戦」優勝賞品",
-        "jp": "「華風戦」優勝賞品",
-        "kr": "「華風戦」優勝賞品"
+        "chs": "赠予金古杯赛事冠军",
+        "chs_t": "贈予金古盃賽事冠軍",
+        "en": "贈予金古盃賽事冠軍",
+        "jp": "贈予金古盃賽事冠軍",
+        "kr": "贈予金古盃賽事冠軍"
       },
       "name": {
-        "chs": "華風戦優勝",
-        "chs_t": "華風戦優勝",
-        "en": "華風戦優勝",
-        "jp": "華風戦優勝",
-        "kr": "華風戦優勝"
+        "chs": "金古神手",
+        "chs_t": "金古神手",
+        "en": "金古神手",
+        "jp": "金古神手",
+        "kr": "金古神手"
       }
     },
     "type": 11,
@@ -58220,95 +58757,6 @@
     "assets": {
       "background": "",
       "icon": {
-        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26million/pic/jp/26million_item.png"
-      },
-      "loadingImage": "",
-      "portraitFrame": "",
-      "tablecloth": "",
-      "tile": "",
-      "titleArt": ""
-    },
-    "audio": null,
-    "canSell": 0,
-    "category": 7,
-    "categoryLabel": "Titles",
-    "characterExchangeUsage": [],
-    "characterMaterialUsage": [],
-    "composeUsage": [],
-    "exchangeReceive": [],
-    "exchangeSpend": [],
-    "func": "",
-    "id": 30557082,
-    "isTitleDefinition": false,
-    "isUnique": 1,
-    "kind": "item",
-    "mallListings": [],
-    "maxStack": 0,
-    "packageContainers": [],
-    "packageContents": [],
-    "profile": {
-      "access": "",
-      "accessInfo": 0,
-      "crossView": 0,
-      "databaseCache": 0,
-      "itemExpire": "2027-11-30 05:00:00",
-      "regionLimit": 0,
-      "sellRewardCount": 0,
-      "sellRewardId": 0
-    },
-    "shopListings": [],
-    "shopPricing": [],
-    "sort": 6099,
-    "sourceLimits": [],
-    "text": {
-      "description": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "expireDescription": {
-        "chs": "2027年11月30日まで",
-        "chs_t": "2027年11月30日まで",
-        "en": "2027年11月30日まで",
-        "jp": "2027年11月30日まで",
-        "kr": "2027年11月30日まで"
-      },
-      "funcDescription": {
-        "chs": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
-        "chs_t": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
-        "en": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
-        "jp": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
-        "kr": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号"
-      },
-      "name": {
-        "chs": "ミリオネア完全制覇",
-        "chs_t": "ミリオネア完全制覇",
-        "en": "ミリオネア完全制覇",
-        "jp": "ミリオネア完全制覇",
-        "kr": "ミリオネア完全制覇"
-      }
-    },
-    "type": 11,
-    "usageCounts": {
-      "characterExchangeUsage": 0,
-      "characterMaterialUsage": 0,
-      "composeUsage": 0,
-      "exchangeReceive": 0,
-      "exchangeSpend": 0,
-      "mallListings": 0,
-      "packageContainers": 0,
-      "packageContents": 0,
-      "shopListings": 0,
-      "shopPricing": 0,
-      "sourceLimits": 0
-    }
-  },
-  {
-    "assets": {
-      "background": "",
-      "icon": {
         "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/xsqhb3/pic/jp/xsqhb3_item.png"
       },
       "loadingImage": "",
@@ -58377,6 +58825,815 @@
         "en": "学生雀魂杯　西場",
         "jp": "学生雀魂杯　西場",
         "kr": "学生雀魂杯　西場"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/chs/26mjqnw2_item.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/chs_t/26mjqnw2_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26mjqnw2/pic/en_chs_t/26mjqnw2_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557079,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2027-12-01 00:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6101,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2027-12-01 00:00:00",
+        "chs_t": "2027-12-01 00:00:00",
+        "en": "2027-12-01 00:00:00",
+        "jp": "2027-12-01 00:00:00",
+        "kr": "2027-12-01 00:00:00"
+      },
+      "funcDescription": {
+        "chs": "赠与哔哩哔哩【麻将全能王】活动赛冠军",
+        "chs_t": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
+        "en": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
+        "jp": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍",
+        "kr": "贈與嗶哩嗶哩【麻將全能王】活動賽冠軍"
+      },
+      "name": {
+        "chs": "麻将全能王S2",
+        "chs_t": "麻將全能王S2",
+        "en": "麻將全能王S2",
+        "jp": "麻將全能王S2",
+        "kr": "麻將全能王S2"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26syzqz/pic/jp/26syzqz_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557080,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2027-12-01 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6102,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2027年12月1日まで",
+        "chs_t": "2027年12月1日まで",
+        "en": "2027年12月1日まで",
+        "jp": "2027年12月1日まで",
+        "kr": "2027年12月1日まで"
+      },
+      "funcDescription": {
+        "chs": "「声優最強戦2026」優勝記念称号",
+        "chs_t": "「声優最強戦2026」優勝記念称号",
+        "en": "「声優最強戦2026」優勝記念称号",
+        "jp": "「声優最強戦2026」優勝記念称号",
+        "kr": "「声優最強戦2026」優勝記念称号"
+      },
+      "name": {
+        "chs": "声優最強戦2026",
+        "chs_t": "声優最強戦2026",
+        "en": "声優最強戦2026",
+        "jp": "声優最強戦2026",
+        "kr": "声優最強戦2026"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/2301hfz/pic/jp/2301hfz_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557081,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-01 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6103,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028年1月1日まで",
+        "chs_t": "2028年1月1日まで",
+        "en": "2028年1月1日まで",
+        "jp": "2028年1月1日まで",
+        "kr": "2028年1月1日まで"
+      },
+      "funcDescription": {
+        "chs": "「華風戦」優勝賞品",
+        "chs_t": "「華風戦」優勝賞品",
+        "en": "「華風戦」優勝賞品",
+        "jp": "「華風戦」優勝賞品",
+        "kr": "「華風戦」優勝賞品"
+      },
+      "name": {
+        "chs": "華風戦優勝",
+        "chs_t": "華風戦優勝",
+        "en": "華風戦優勝",
+        "jp": "華風戦優勝",
+        "kr": "華風戦優勝"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26million/pic/jp/26million_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557082,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2027-11-30 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6104,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2027年11月30日まで",
+        "chs_t": "2027年11月30日まで",
+        "en": "2027年11月30日まで",
+        "jp": "2027年11月30日まで",
+        "kr": "2027年11月30日まで"
+      },
+      "funcDescription": {
+        "chs": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
+        "chs_t": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
+        "en": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
+        "jp": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号",
+        "kr": "「麻雀ミリオネア」で5戦全て勝ち抜いた猛者が冠する限定称号"
+      },
+      "name": {
+        "chs": "ミリオネア完全制覇",
+        "chs_t": "ミリオネア完全制覇",
+        "en": "ミリオネア完全制覇",
+        "jp": "ミリオネア完全制覇",
+        "kr": "ミリオネア完全制覇"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/chs_t/25catfoodbowl_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/en_en/25catfoodbowl_item.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/kr/25catfoodbowl_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557083,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-24 15:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6105,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028-01-24 00:00:00",
+        "chs_t": "2028-01-24 00:00:00",
+        "en": "2028-01-24 00:00:00",
+        "jp": "2028-01-24 00:00:00",
+        "kr": "2028-01-24 00:00:00"
+      },
+      "funcDescription": {
+        "chs": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "chs_t": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "en": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "jp": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "kr": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament."
+      },
+      "name": {
+        "chs": "Limited Title",
+        "chs_t": "Limited Title",
+        "en": "Limited Title",
+        "jp": "Limited Title",
+        "kr": "Limited Title"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/en_kr/27mkc_item.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/kr/27mkc_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557084,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-23 23:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6106,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028-01-24 00:00:00",
+        "chs_t": "2028-01-24 00:00:00",
+        "en": "2028-01-24 00:00:00",
+        "jp": "2028-01-24 00:00:00",
+        "kr": "2028-01-24 00:00:00"
+      },
+      "funcDescription": {
+        "chs": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "chs_t": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "en": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "jp": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "kr": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)"
+      },
+      "name": {
+        "chs": "MKC 2027 국사무쌍",
+        "chs_t": "MKC 2027 국사무쌍",
+        "en": "MKC 2027 국사무쌍",
+        "jp": "MKC 2027 국사무쌍",
+        "kr": "MKC 2027 국사무쌍"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs/24sxz4_item.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs_t/24sxz4_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/en_chs_t/24sxz4_item.png",
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/jp/24sxz4_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557085,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-01 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6107,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028年1月1日まで",
+        "chs_t": "2028年1月1日まで",
+        "en": "2028年1月1日まで",
+        "jp": "2028年1月1日まで",
+        "kr": "2028年1月1日まで"
+      },
+      "funcDescription": {
+        "chs": "四象戦冬の陣優勝称号",
+        "chs_t": "四象戦冬の陣優勝称号",
+        "en": "四象戦冬の陣優勝称号",
+        "jp": "四象戦冬の陣優勝称号",
+        "kr": "四象戦冬の陣優勝称号"
+      },
+      "name": {
+        "chs": "四象・玄武",
+        "chs_t": "四象・玄武",
+        "en": "四象・玄武",
+        "jp": "四象・玄武",
+        "kr": "四象・玄武"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/2306iw/pic/jp/2306iw_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557086,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-01 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6108,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028年1月1日まで",
+        "chs_t": "2028年1月1日まで",
+        "en": "2028年1月1日まで",
+        "jp": "2028年1月1日まで",
+        "kr": "2028年1月1日まで"
+      },
+      "funcDescription": {
+        "chs": "雀魂インビテーショナル2026冬優勝記念称号",
+        "chs_t": "雀魂インビテーショナル2026冬優勝記念称号",
+        "en": "雀魂インビテーショナル2026冬優勝記念称号",
+        "jp": "雀魂インビテーショナル2026冬優勝記念称号",
+        "kr": "雀魂インビテーショナル2026冬優勝記念称号"
+      },
+      "name": {
+        "chs": "雀魂インビ冬将軍",
+        "chs_t": "雀魂インビ冬将軍",
+        "en": "雀魂インビ冬将軍",
+        "jp": "雀魂インビ冬将軍",
+        "kr": "雀魂インビ冬将軍"
+      }
+    },
+    "type": 11,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26caihong1/pic/jp/26caihong1_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30557087,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2028-01-01 05:00:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 6109,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "expireDescription": {
+        "chs": "2028年1月1日まで",
+        "chs_t": "2028年1月1日まで",
+        "en": "2028年1月1日まで",
+        "jp": "2028年1月1日まで",
+        "kr": "2028年1月1日まで"
+      },
+      "funcDescription": {
+        "chs": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "chs_t": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "en": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "jp": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "kr": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号"
+      },
+      "name": {
+        "chs": "にじLリーグ優勝",
+        "chs_t": "にじLリーグ優勝",
+        "en": "にじLリーグ優勝",
+        "jp": "にじLリーグ優勝",
+        "kr": "にじLリーグ優勝"
       }
     },
     "type": 11,
@@ -59070,7 +60327,7 @@
       "name": {
         "chs": "立直棒-仿生喵",
         "chs_t": "立直棒-仿生喵",
-        "en": "Richi Bet - Bionic Kitten",
+        "en": "Riichi Bet - Bionic Kitten",
         "jp": "サイバーネコの立直棒",
         "kr": "사이버네코 리치봉"
       }
@@ -59157,7 +60414,7 @@
       "name": {
         "chs": "立直棒-夹心猫团子",
         "chs_t": "立直棒-夾心貓團子",
-        "en": "Richi Bet - Cat Dango with Filling",
+        "en": "Riichi Bet - Cat Dango with Filling",
         "jp": "猫団子の立直棒",
         "kr": "고양이 당고 리치봉"
       }
@@ -60225,7 +61482,7 @@
       "description": {
         "chs": "带来快乐的水，用它立直也一定能带来快乐。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "帶來快樂的水，用它立直也一定能帶來快樂。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The drink of happiness. Declaring Riichi with it will surely bring happiness as well.(Event limited, will be unobtainable after the end of event)",
+        "en": "The drink of happiness. Declaring Riichi with it will surely bring happiness as well. (Event limited, will be unobtainable after the end of event)",
         "jp": "笑顔をもたらす炭酸飲料で立直すれば、相手にもきっと笑顔を分け与えられるはず！",
         "kr": "즐거움을 주는 물, 이걸로 리치하면 반드시 즐거울 것이다."
       },
@@ -60312,7 +61569,7 @@
       "description": {
         "chs": "岚星记录麻将秘技的卷轴，字很小需要使用放大镜。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "嵐星記錄麻將秘技的卷軸，字很小需要使用放大鏡。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "A scroll Ransei uses to record secret mahjong techniques. The letters are very small, reading requires a magnifying glass.(Event limited, will be unobtainable after the end of event)",
+        "en": "A scroll Ransei uses to record secret mahjong techniques. The letters are very small, reading requires a magnifying glass. (Event limited, will be unobtainable after the end of event)",
         "jp": "嵐星が「麻雀の奥義」を記録するのに使う巻物。とても細かい字で、虫眼鏡が無いと読めない。",
         "kr": "란세이의 마작 비밀 기술이 적힌 두루마리. 글씨가 작아 돋보기로 봐야한다."
       },
@@ -60768,7 +62025,7 @@
       "name": {
         "chs": "立直棒-棒球英杰",
         "chs_t": "立直棒-棒球英傑",
-        "en": "Riichi Bet - Baseball Champrion",
+        "en": "Riichi Bet - Baseball Champion",
         "jp": "球児の立直棒",
         "kr": "야구 챔피언 리치봉"
       }
@@ -60921,7 +62178,7 @@
       "description": {
         "chs": "这颗星星，是为你闪烁的。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "這顆星星，是為你閃爍的。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "This star shines for you.(Event limited, will be unobtainable after the end of event)",
+        "en": "This star shines for you. (Event limited, will be unobtainable after the end of event)",
         "jp": "この星は君のために輝く。",
         "kr": "당신을 위해 반짝이는 별."
       },
@@ -61095,7 +62352,7 @@
       "description": {
         "chs": "可爱的小鳄霸不止在服装、唱歌，甚至在麻将领域也有着很高的造诣。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "可愛的小鱷霸不止在服裝、唱歌，甚至在麻將領域也有著很高的造詣。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The adorable little crook-codile excels not only in fashion and singing but also has a high level of skill in Mahjong.(Event limited, will be unobtainable after the end of event)",
+        "en": "The adorable little crook-codile excels not only in fashion and singing but also has a high level of skill in Mahjong. (Event limited, will be unobtainable after the end of event)",
         "jp": "幼いワニJr.はワニの王になることを夢見て、麻雀の世界で頭角を現していくのであった。",
         "kr": "귀여운 꼬마 악어는 옷, 노래뿐만 아니라 마작까지도 통달했다."
       },
@@ -61356,7 +62613,7 @@
       "description": {
         "chs": "古文明掌管点数的神向你抛出的圣枝。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "古文明掌管點數的神向你拋出的聖枝。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "A sacred golden branch, offered by an ancient god of fortune to guide your score.(Event limited, will be unobtainable after the end of event)",
+        "en": "A sacred golden branch, offered by an ancient god of fortune to guide your score. (Event limited, will be unobtainable after the end of event)",
         "jp": "点数を司る神の象徴である、聖なる木の枝。",
         "kr": "점수를 관장하는 신이 신성한 가지를 건넨다."
       },
@@ -61443,7 +62700,7 @@
       "description": {
         "chs": "不仅光彩夺目，更为神奇的是它不会点燃麻将桌。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "不僅光彩奪目，更為神奇的是它不會點燃麻將桌。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "It's gorgeous, sure. But the truly amazing part? It won't burn the table.(Event limited, will be unobtainable after the end of event)",
+        "en": "It's gorgeous, sure. But the truly amazing part? It won't burn the table. (Event limited, will be unobtainable after the end of event)",
         "jp": "雀卓を燃やすことのない、安全に楽しめる綺麗な線香花火。",
         "kr": "눈부시게 빛나지만, 작탁을 태우진 않는다."
       },
@@ -61530,7 +62787,7 @@
       "description": {
         "chs": "由猫猫赐福的箭矢，祈福费用只需要一个猫罐头。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "由貓貓賜福的箭矢，祈福費用只需要一個貓罐頭。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "An arrow bestowed with a feline blessing. To invoke its favor, one need only offer a humble can of treats.(Event limited, will be unobtainable after the end of event)",
+        "en": "An arrow bestowed with a feline blessing. To invoke its favor, one need only offer a humble can of treats. (Event limited, will be unobtainable after the end of event)",
         "jp": "猫缶を一缶失う代わりに、猫ちゃんより授かった破魔矢。猫ちゃんの加護あれ～！",
         "kr": "고양이의 축복을 받은 화살. 소원의 대가는 통조림 1개다."
       },
@@ -61815,6 +63072,93 @@
         "en": "Riichi Bet - Resonant Strings",
         "jp": "渾身の一音の立直棒",
         "kr": "조율의 현 리치봉"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/lizhibang/liqi_26dongri/pic/common/liqi_26dongri.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Riichi Bets",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30560014,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 7041,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "当秘钥中的星光闪耀，好运也在牌局中悄然汇聚，属于你的胜利之星，正在降临。(当期活动限定，活动结束后将从卡池中下架)",
+        "chs_t": "當祕鑰中的星光閃耀，好運也在牌局中悄然匯聚，屬於你的勝利之星，正在降臨。(當期活動限定，活動結束後將從卡池中下架)",
+        "en": "Turn the key. Let a little starlight – and good fortune – in.",
+        "jp": "鍵に宿った星が瞬けば、幸運も牌へと集まりだす。あれはきっと、あなたを照らす勝利の星。",
+        "kr": "비밀 열쇠 속 별빛이 빛나면, 행운이 대국에 조용히 모여든다. 당신만의 승리의 별이 강림하고 있다."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、立直棒を変更できる。（イベント期間限定。期間終了後は入手できなくなります。）",
+        "kr": "장식품 화면에서 리치봉을 변경할 수 있다."
+      },
+      "name": {
+        "chs": "立直棒-星芒秘钥",
+        "chs_t": "立直棒-星芒祕鑰",
+        "en": "Riichi Bet - A Twist of Luck",
+        "jp": "立直棒：群星の鍵",
+        "kr": "별빛 비밀 열쇠 리치봉"
       }
     },
     "type": 0,
@@ -64057,7 +65401,7 @@
       "description": {
         "chs": "魂天神社新年限定吉祥物，摆在家里能够有效增加未来一年摸到的宝牌数。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "魂天神社新年限定吉祥物，擺在家裡能夠有效增加未來一年摸到的寶牌數。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Mahjong Soul Shrine's New Year-limited mascot. Place it in your home to increase your luck in getting Dora tiles in the next year.(Event limited, will be unobtainable after the end of event)",
+        "en": "Mahjong Soul Shrine's New Year-limited mascot. Place it in your home to increase your luck in getting Dora tiles in the next year. (Event limited, will be unobtainable after the end of event)",
         "jp": "魂天神社の新年限定グッズ。家に置くと一年間のドラ運を著しく改善できるという。",
         "kr": "혼천신사 새해 한정 행운의 물건. 집 안에 두면 도라패를 얻을 확률이 올라갈지도 모른다.(이벤트 기간 중에만 획득 가능)"
       },
@@ -66181,7 +67525,7 @@
       "description": {
         "chs": "白雪皑皑的夜晚，快来堆雪人吧！(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "白雪皚皚的夜晚，快來堆雪人吧！(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Let’s make a snowman on this snowy night! (Event limited, will be unobtainable after the end of event)",
+        "en": "Let's make a snowman on this snowy night! (Event limited, will be unobtainable after the end of event)",
         "jp": "雪が降り積もるこんな夜に、一緒に雪だるま作ろう？",
         "kr": "이렇게 눈 내리는 밤에는, 함께 눈사람 만들지 않을래?"
       },
@@ -70962,7 +72306,7 @@
       "description": {
         "chs": "月辉盈袖邀佳兴，一局清欢好景明。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "月輝盈袖邀佳興，一局清歡好景明。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Full moon, bright spirits. A game of pure joy, bathed in silver light.(Event limited, will be unobtainable after the end of event)",
+        "en": "Full moon, bright spirits. A game of pure joy, bathed in silver light. (Event limited, will be unobtainable after the end of event)",
         "jp": "烏羽玉の 夜に浮かびし 望月の 影ぞ落ちぬる 牌のまにまに",
         "kr": "소매 가득 달빛이 스며들고, 한 국의 여유에 경치가 환해진다."
       },
@@ -71421,6 +72765,183 @@
         "en": "桌布-官方賽事高校聯賽",
         "jp": "桌布-官方賽事高校聯賽",
         "kr": "桌布-官方賽事高校聯賽"
+      }
+    },
+    "type": 6,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/tablecloth/tablecloth_26dongri/pic/common/tablecloth_26dongri.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/tablecloth/tablecloth_26dongri/3d/texture/Table_Dif.png",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Tablecloths",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30580033,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 10052,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "放松，放松～烦恼正在一点点蒸发中，请耐心等待清零——",
+        "chs_t": "放鬆，放鬆~煩惱正在一點點蒸發中，請耐心等待清零——",
+        "en": "Capybara, capybara~ No thoughts. No rush. Just a little guy having a little soak.",
+        "jp": "悩みがすっかり消えちゃうまで、のんびり、ゆったり。",
+        "kr": "릴렉스, 릴렉스~ 고뇌가 조금씩 증발하고 있으니, 인내심을 가지고 기다려 주세요."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、雀卓を変更できる。",
+        "kr": "장식품 화면에서 작탁을 변경할 수 있다."
+      },
+      "name": {
+        "chs": "桌布-放松时间",
+        "chs_t": "桌布-放鬆時間",
+        "en": "Tablecloth - Chill Like a Capy",
+        "jp": "リラックスタイムの雀卓",
+        "kr": "작탁: 여유로운 시간"
+      }
+    },
+    "type": 6,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/tablecloth/tablecloth_27mkc/pic/en_kr/tablecloth_27mkc.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/tablecloth/tablecloth_27mkc/pic/kr/tablecloth_27mkc.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/tablecloth/tablecloth_27mkc/3d/texture/Table_Dif.png",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Tablecloths",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30580034,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 10053,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+        "chs_t": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+        "en": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+        "jp": "MKC 2027 대회 라이브 스트리밍 전용 작탁.",
+        "kr": "MKC 2027 대회 라이브 스트리밍 전용 작탁."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、雀卓を変更できる。",
+        "kr": "장식품 화면에서 작탁을 변경 가능."
+      },
+      "name": {
+        "chs": "작탁: MKC 2027",
+        "chs_t": "작탁: MKC 2027",
+        "en": "작탁: MKC 2027",
+        "jp": "작탁: MKC 2027",
+        "kr": "작탁: MKC 2027"
       }
     },
     "type": 6,
@@ -73149,7 +74670,7 @@
       "description": {
         "chs": "杀机隐于静寂当中。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "殺機隱於靜寂當中。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "The killing intent disguises itself in the tranquility.(Event limited, will be unobtainable after the end of event)",
+        "en": "The killing intent disguises itself in the tranquility. (Event limited, will be unobtainable after the end of event)",
         "jp": "静寂の中に潜みし殺意。",
         "kr": "고요 속에 살기를 감추다."
       },
@@ -73689,7 +75210,7 @@
       "description": {
         "chs": "伴随着神奇的音乐，美妙的牌局延续了一个又一个夜晚。(当期活动限定，活动结束后将从卡池中下架)",
         "chs_t": "伴隨著神奇的音樂，美妙的牌局延續了一個又一個夜晚。(當期活動限定，活動結束後將從卡池中下架)",
-        "en": "Accompanied by this music, the wonderful games keep on one night after the next.(Event limited, will be unobtainable after the end of event)",
+        "en": "Accompanied by this music, the wonderful games keep on one night after the next. (Event limited, will be unobtainable after the end of event)",
         "jp": "音楽とともに、一つまた一つと対局が夜を越えていく。",
         "kr": "이 신기한 음악을 따라, 미묘한 대국이 한밤 또 한밤 흘러간다."
       },
@@ -74424,7 +75945,7 @@
       "description": {
         "chs": "“每年神社庭院里的春樱绽开时，都会有很多人来给一姬送好吃的，这是为什么呢？喵~”",
         "chs_t": "「每年神社庭院裡的春櫻綻開時，都會有很多人來給一姬送好吃的，這是為什麼呢？喵~」",
-        "en": "Every year when sakura blossoms, people will visit the shrine to offer Ichihime their delicious foods. What’s all that about? Nyaa~",
+        "en": "Every year when sakura blossoms, people will visit the shrine to offer Ichihime their delicious foods. What's all that about? Nyaa~",
         "jp": "毎年神社の桜が咲く頃になると、人がいっぱいきて美味しい物をくれるにゃ！どうしてかにゃ？",
         "kr": "매년 신사의 벚꽃이 필 무렵이 되면, 사람들이 잔뜩 와서 맛있는 걸 준다냥! 왜 그런 걸까냥?"
       },
@@ -76814,6 +78335,126 @@
         "en": "Among the Wildflowers",
         "jp": "風車と花畑",
         "kr": "꽃밭의 풍차"
+      }
+    },
+    "type": 8,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 1,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/extendRes/skin_shop/common/beijing_xinghaibiduan.png",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/lobby_background/beijing_xinghaibiduan/pic/common/beijing_xinghaibiduan.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 5,
+    "categoryLabel": "Backgrounds",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30700011,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [
+      {
+        "buyLimit": 1,
+        "category": 7,
+        "discount": 10000,
+        "id": 6015,
+        "launchTime": "2026-12-16 05:00:00+08",
+        "priceRaw": "100004-600",
+        "prices": [
+          {
+            "count": 600,
+            "itemId": 100004,
+            "raw": "100004-600"
+          }
+        ],
+        "text": {
+          "description": {
+            "chs": "",
+            "chs_t": "",
+            "en": "",
+            "jp": "",
+            "kr": ""
+          },
+          "name": {
+            "chs": "星海彼端",
+            "chs_t": "星海彼端",
+            "en": "Beyond the Blue",
+            "jp": "星の海の彼方",
+            "kr": "은하의 저편"
+          }
+        },
+        "zone": "1,2,3"
+      }
+    ],
+    "shopPricing": [],
+    "sort": 14022,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "浩瀚星河与无垠大海在夜色中交汇，循着交错的星光望去，似乎能看见遥远银河的另一端。",
+        "chs_t": "浩瀚星河與無垠大海在夜色中交匯，循著交錯的星光望去，似乎能看見遙遠銀河的另一端。",
+        "en": "An endless sea. A sky full of stars. You could get wonderfully lost out here.",
+        "jp": "果てしない星の海と大海原が夜に溶け合う。光が交差する先に見えるは、遥かな銀河の果て。",
+        "kr": "무수한 별들과 무한한 바다가 밤하늘에서 교차하는 곳. 별빛을 따라가다 보면 아득히 먼 은하의 저편이 보이는 듯하다."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击寮舍-装扮更换",
+        "chs_t": "點選宿舍-裝扮更換",
+        "en": "Tap Dorm - Decoration to equip.",
+        "jp": "装飾で設定することで、背景を変更できる。",
+        "kr": "장식품 화면에서 배경을 변경할 수 있다."
+      },
+      "name": {
+        "chs": "星海彼端",
+        "chs_t": "星海彼端",
+        "en": "Beyond the Blue",
+        "jp": "星の海の彼方",
+        "kr": "은하의 저편"
       }
     },
     "type": 8,
@@ -82071,7 +83712,7 @@
         "chs_t": "點選倉庫-插畫更換",
         "en": "Tap Items - Illustration to equip.",
         "jp": "倉庫・イラストで設定できる",
-        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
       },
       "name": {
         "chs": "雾眠之岛-2026",
@@ -82158,7 +83799,7 @@
         "chs_t": "點選倉庫-插畫更換",
         "en": "Tap Items - Illustration to equip.",
         "jp": "倉庫・イラストで設定できる",
-        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
       },
       "name": {
         "chs": "于遥远之地-2026",
@@ -82179,6 +83820,246 @@
       "packageContainers": 0,
       "packageContents": 0,
       "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/261201/thumb/common/261201_thumb.png",
+      "loadingImage": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/261201/main/common/261201.png",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 8,
+    "categoryLabel": "Loading Screens",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 307499,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [
+      {
+        "buyLimit": 1,
+        "category": 9,
+        "discount": 10000,
+        "id": 9085,
+        "launchTime": "",
+        "priceRaw": "302006-8",
+        "prices": [
+          {
+            "count": 8,
+            "itemId": 302006,
+            "raw": "302006-8"
+          }
+        ],
+        "text": {
+          "description": {
+            "chs": "",
+            "chs_t": "",
+            "en": "",
+            "jp": "",
+            "kr": ""
+          },
+          "name": {
+            "chs": "",
+            "chs_t": "",
+            "en": "",
+            "jp": "",
+            "kr": ""
+          }
+        },
+        "zone": "1,2,3"
+      }
+    ],
+    "shopPricing": [],
+    "sort": 15099,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "嘘——轻轻翻开这本神奇的故事书，沉睡的奇妙世界便苏醒啦！",
+        "chs_t": "噓——輕輕翻開這本神奇的故事書，沉睡的奇妙世界便甦醒啦！",
+        "en": "Open the book, and snow begins to fall. Fairy lights twinkle among the firs as a sleepy castle lights up, window by window.",
+        "jp": "不思議な絵本を開けば、物語の世界が目を覚ます！",
+        "kr": "쉿! 신비한 동화책을 살며시 펼치자, 잠들어 있던 환상의 세계가 깨어났다!"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击仓库-插画更换",
+        "chs_t": "點選倉庫-插畫更換",
+        "en": "Tap Items - Illustration to equip.",
+        "jp": "倉庫・イラストで設定できる",
+        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      },
+      "name": {
+        "chs": "纸间奇境-2026",
+        "chs_t": "紙間奇境-2026",
+        "en": "A Kingdom Tucked Away (2026)",
+        "jp": "絵本の中のワンダーランド -2026",
+        "kr": "동화 속 왕국-2026"
+      }
+    },
+    "type": 12,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 1,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/261202/thumb/common/261202_thumb.png",
+      "loadingImage": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/261202/main/common/261202.png",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 8,
+    "categoryLabel": "Loading Screens",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 307500,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [
+      {
+        "buyLimit": 1,
+        "category": 9,
+        "discount": 10000,
+        "id": 9086,
+        "launchTime": "",
+        "priceRaw": "302007-8",
+        "prices": [
+          {
+            "count": 8,
+            "itemId": 302007,
+            "raw": "302007-8"
+          }
+        ],
+        "text": {
+          "description": {
+            "chs": "",
+            "chs_t": "",
+            "en": "",
+            "jp": "",
+            "kr": ""
+          },
+          "name": {
+            "chs": "",
+            "chs_t": "",
+            "en": "",
+            "jp": "",
+            "kr": ""
+          }
+        },
+        "zone": "1,2,3"
+      }
+    ],
+    "shopPricing": [],
+    "sort": 15100,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "花瓣纷飞，泉水潺潺，一池暖意间，藏着少女说不完的悄悄话。",
+        "chs_t": "花瓣紛飛，泉水潺潺，一池暖意間，藏著少女說不完的悄悄話。",
+        "en": "Warm water, floating petals, and secrets that stay between friends.",
+        "jp": "舞う花びら、沸き出でる温泉。湯けむりの中で聞こえてくるのは、少女たちの内緒話。",
+        "kr": "물이 졸졸 흐르고 꽃잎이 흩날리는 따스한 연못 안에 소녀들의 끝나지 않는 속삭임이 담겨 있다."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击仓库-插画更换",
+        "chs_t": "點選倉庫-插畫更換",
+        "en": "Tap Items - Illustration to equip.",
+        "jp": "倉庫・イラストで設定できる",
+        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      },
+      "name": {
+        "chs": "暖意悠时-2026",
+        "chs_t": "暖意悠時-2026",
+        "en": "Blossom Springs (2026)",
+        "jp": "ぬくもりのひととき -2026",
+        "kr": "따뜻함이 흐르는 때-2026"
+      }
+    },
+    "type": 12,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 1,
       "shopPricing": 0,
       "sourceLimits": 0
     }
@@ -84254,6 +86135,93 @@
         "en": "Protector of Yuzu",
         "jp": "ゆずの守護者",
         "kr": "유즈의 수호자"
+      }
+    },
+    "type": 12,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/CG20000132/thumb/common/CG20000132_thumb.png",
+      "loadingImage": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/loading_cg/CG20000132/main/common/CG20000132.png",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 8,
+    "categoryLabel": "Loading Screens",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30740025,
+    "isTitleDefinition": false,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 0,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 16025,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "【阿南刻的守护者】成就纪念插图",
+        "chs_t": "【阿南刻的守護者】成就紀念插圖",
+        "en": "[Protector of Ananke] Achievement Commemoration",
+        "jp": "「アナンケーの守護者」記念イラスト",
+        "kr": "[아난케의 수호자] 달성 기념 일러스트"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "点击仓库-插画更换",
+        "chs_t": "點選倉庫-插畫更換",
+        "en": "Tap Items - Illustration to equip.",
+        "jp": "倉庫・イラストで設定できる",
+        "kr": "[창고]-[일러스트]에서 변경할 수 있다."
+      },
+      "name": {
+        "chs": "阿南刻的守护者",
+        "chs_t": "阿南刻的守護者",
+        "en": "Protector of Ananke",
+        "jp": "アナンケーの守護者",
+        "kr": "아난케의 수호자"
       }
     },
     "type": 12,
@@ -101208,7 +103176,7 @@
   {
     "assets": {
       "background": "",
-      "icon": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/extend/26dongri/main/pic_scattered/common/touzi.png",
       "loadingImage": "",
       "portraitFrame": "",
       "tablecloth": "",
@@ -101571,7 +103539,7 @@
   {
     "assets": {
       "background": "",
-      "icon": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/extend/26dongri/main/pic_scattered/common/touzi.png",
       "loadingImage": "",
       "portraitFrame": "",
       "tablecloth": "",
@@ -101635,9 +103603,9 @@
       "name": {
         "chs": "骰子",
         "chs_t": "骰子",
-        "en": "Normal Dice",
+        "en": "Standard Die",
         "jp": "サイコロ",
-        "kr": "주사위"
+        "kr": "일반 주사위"
       }
     },
     "type": 0,
@@ -101658,7 +103626,7 @@
   {
     "assets": {
       "background": "",
-      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/extendRes/items/common/yaokongtouzi.png",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/extend/26dongri/main/pic_scattered/common/yaokongtouzi.png",
       "loadingImage": "",
       "portraitFrame": "",
       "tablecloth": "",
@@ -101722,7 +103690,7 @@
       "name": {
         "chs": "遥控骰子",
         "chs_t": "遙控骰子",
-        "en": "Controlled Dice",
+        "en": "Choice Die",
         "jp": "遠隔操作サイコロ",
         "kr": "확정 주사위"
       }
@@ -117141,7 +119109,7 @@
     },
     "shopListings": [],
     "shopPricing": [],
-    "sort": 20180,
+    "sort": 20181,
     "sourceLimits": [],
     "text": {
       "description": {
@@ -117228,7 +119196,7 @@
     },
     "shopListings": [],
     "shopPricing": [],
-    "sort": 20181,
+    "sort": 20182,
     "sourceLimits": [],
     "text": {
       "description": {
@@ -117258,6 +119226,93 @@
         "en": "Alchemy Pts",
         "jp": "探索PT",
         "kr": "탐색 포인트"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/extend/2612winter/main/pic_scattered/common/twyt.png",
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": ""
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 1,
+    "categoryLabel": "Consumables",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 30900113,
+    "isTitleDefinition": false,
+    "isUnique": 0,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "2027-02-17 04:59:00",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 20183,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "到达魂天段位的雀士大人收到的邀请函，获得天外有天的参赛资格（赛季结束后自动回收）",
+        "chs_t": "到達魂天段位的雀士大人收到的邀請函，獲得天外有天的參賽資格（賽季結束後自動回收）",
+        "en": "An invitation bestowed upon Celestial players. Only those who hold it may compete in Heavens Beyond. (Automatically removed at the end of the season.)",
+        "jp": "魂天の雀士に贈る招待状。\nこの招待状を持つ者のみが「天上の戦」に参加できる。\n※シーズン終了後に回収されます。",
+        "kr": "혼천 등급의 작사님에게 보내는 초대장. 천외천에 참가할 자격이 주어진다. (시즌 종료 후 회수됩니다)"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "活动限定道具",
+        "chs_t": "活動限定道具",
+        "en": "Event-limited item.",
+        "jp": "イベント「天上の戦」のイベントアイテム。",
+        "kr": "기간 한정 아이템."
+      },
+      "name": {
+        "chs": "天外有天邀请函",
+        "chs_t": "天外有天邀請函",
+        "en": "An Invitation to Heavens Beyond",
+        "jp": "天上の招待状",
+        "kr": "천외천 초대장"
       }
     },
     "type": 0,
@@ -128479,101 +130534,6 @@
   {
     "assets": {
       "background": "",
-      "icon": {
-        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei_item.png",
-        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei_item.png",
-        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei_item.png"
-      },
-      "loadingImage": "",
-      "portraitFrame": "",
-      "tablecloth": "",
-      "tile": "",
-      "titleArt": {
-        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei.png",
-        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei.png",
-        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei.png"
-      }
-    },
-    "audio": null,
-    "canSell": 0,
-    "category": 7,
-    "categoryLabel": "Titles",
-    "characterExchangeUsage": [],
-    "characterMaterialUsage": [],
-    "composeUsage": [],
-    "exchangeReceive": [],
-    "exchangeSpend": [],
-    "func": "",
-    "id": 600173,
-    "isTitleDefinition": true,
-    "isUnique": 1,
-    "kind": "item",
-    "mallListings": [],
-    "maxStack": 1,
-    "packageContainers": [],
-    "packageContents": [],
-    "profile": {
-      "access": "",
-      "accessInfo": 0,
-      "crossView": 0,
-      "databaseCache": 0,
-      "itemExpire": "",
-      "regionLimit": 0,
-      "sellRewardCount": 0,
-      "sellRewardId": 0
-    },
-    "shopListings": [],
-    "shopPricing": [],
-    "sort": 40112,
-    "sourceLimits": [],
-    "text": {
-      "description": {
-        "chs": "赠予金古杯赛事冠军",
-        "chs_t": "贈予金古盃賽事冠軍",
-        "en": "贈予金古盃賽事冠軍",
-        "jp": "贈予金古盃賽事冠軍",
-        "kr": "贈予金古盃賽事冠軍"
-      },
-      "expireDescription": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "funcDescription": {
-        "chs": "",
-        "chs_t": "",
-        "en": "",
-        "jp": "",
-        "kr": ""
-      },
-      "name": {
-        "chs": "金古神手",
-        "chs_t": "金古神手",
-        "en": "金古神手",
-        "jp": "金古神手",
-        "kr": "金古神手"
-      }
-    },
-    "type": 0,
-    "usageCounts": {
-      "characterExchangeUsage": 0,
-      "characterMaterialUsage": 0,
-      "composeUsage": 0,
-      "exchangeReceive": 0,
-      "exchangeSpend": 0,
-      "mallListings": 0,
-      "packageContainers": 0,
-      "packageContents": 0,
-      "shopListings": 0,
-      "shopPricing": 0,
-      "sourceLimits": 0
-    }
-  },
-  {
-    "assets": {
-      "background": "",
       "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/mjwg/pic/common/mjwg_item.png",
       "loadingImage": "",
       "portraitFrame": "",
@@ -128738,6 +130698,101 @@
         "en": "四象戰冠軍",
         "jp": "四象・白虎",
         "kr": "四象戰冠軍"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei_item.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs/25jingubei.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/chs_t/25jingubei.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25jingubei/pic/en_chs_t/25jingubei.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600173,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40115,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "赠予金古杯赛事冠军",
+        "chs_t": "贈予金古盃賽事冠軍",
+        "en": "贈予金古盃賽事冠軍",
+        "jp": "贈予金古盃賽事冠軍",
+        "kr": "贈予金古盃賽事冠軍"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "金古神手",
+        "chs_t": "金古神手",
+        "en": "金古神手",
+        "jp": "金古神手",
+        "kr": "金古神手"
       }
     },
     "type": 0,
@@ -129308,6 +131363,473 @@
   {
     "assets": {
       "background": "",
+      "icon": {
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/chs_t/25catfoodbowl_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/en_en/25catfoodbowl_item.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/kr/25catfoodbowl_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/chs_t/25catfoodbowl.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/en_en/25catfoodbowl.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/25catfoodbowl/pic/kr/25catfoodbowl.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600180,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40122,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "chs_t": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "en": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "jp": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament.",
+        "kr": "Awarded to the champion of the official Mahjong Soul Catfood Bowl tournament."
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "Limited Title",
+        "chs_t": "Limited Title",
+        "en": "Limited Title",
+        "jp": "Limited Title",
+        "kr": "Limited Title"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/en_kr/27mkc_item.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/kr/27mkc_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/en_kr/27mkc.png",
+        "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/27mkc/pic/kr/27mkc.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600181,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40123,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "chs_t": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "en": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "jp": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)",
+        "kr": "MKC 2027 대회 우승자 전용 칭호(유효기간 1년)"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "MKC 2027 국사무쌍",
+        "chs_t": "MKC 2027 국사무쌍",
+        "en": "MKC 2027 국사무쌍",
+        "jp": "MKC 2027 국사무쌍",
+        "kr": "MKC 2027 국사무쌍"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs/24sxz4_item.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs_t/24sxz4_item.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/en_chs_t/24sxz4_item.png",
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/jp/24sxz4_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs/24sxz4.png",
+        "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/chs_t/24sxz4.png",
+        "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/en_chs_t/24sxz4.png",
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/24sxz4/pic/jp/24sxz4.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600182,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40124,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "赠予四象战冠军",
+        "chs_t": "贈予四象戰冠軍",
+        "en": "贈予四象戰冠軍",
+        "jp": "四象戦冬の陣優勝称号",
+        "kr": "贈予四象戰冠軍"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "四象战冠军",
+        "chs_t": "四象戰冠軍",
+        "en": "四象戰冠軍",
+        "jp": "四象・白虎",
+        "kr": "四象戰冠軍"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/2306iw/pic/jp/2306iw_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/2306iw/pic/jp/2306iw.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600183,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40125,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "雀魂インビテーショナル2026冬優勝記念称号",
+        "chs_t": "雀魂インビテーショナル2026冬優勝記念称号",
+        "en": "雀魂インビテーショナル2026冬優勝記念称号",
+        "jp": "雀魂インビテーショナル2026冬優勝記念称号",
+        "kr": "雀魂インビテーショナル2026冬優勝記念称号"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "雀魂インビ冬将軍",
+        "chs_t": "雀魂インビ冬将軍",
+        "en": "雀魂インビ冬将軍",
+        "jp": "雀魂インビ冬将軍",
+        "kr": "雀魂インビ冬将軍"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
+      "icon": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26caihong1/pic/jp/26caihong1_item.png"
+      },
+      "loadingImage": "",
+      "portraitFrame": "",
+      "tablecloth": "",
+      "tile": "",
+      "titleArt": {
+        "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/deco/title/26caihong1/pic/jp/26caihong1.png"
+      }
+    },
+    "audio": null,
+    "canSell": 0,
+    "category": 7,
+    "categoryLabel": "Titles",
+    "characterExchangeUsage": [],
+    "characterMaterialUsage": [],
+    "composeUsage": [],
+    "exchangeReceive": [],
+    "exchangeSpend": [],
+    "func": "",
+    "id": 600184,
+    "isTitleDefinition": true,
+    "isUnique": 1,
+    "kind": "item",
+    "mallListings": [],
+    "maxStack": 1,
+    "packageContainers": [],
+    "packageContents": [],
+    "profile": {
+      "access": "",
+      "accessInfo": 0,
+      "crossView": 0,
+      "databaseCache": 0,
+      "itemExpire": "",
+      "regionLimit": 0,
+      "sellRewardCount": 0,
+      "sellRewardId": 0
+    },
+    "shopListings": [],
+    "shopPricing": [],
+    "sort": 40126,
+    "sourceLimits": [],
+    "text": {
+      "description": {
+        "chs": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "chs_t": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "en": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "jp": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号",
+        "kr": "にじさんじ麻雀杯 Lリーグ2026優勝チーム称号"
+      },
+      "expireDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "funcDescription": {
+        "chs": "",
+        "chs_t": "",
+        "en": "",
+        "jp": "",
+        "kr": ""
+      },
+      "name": {
+        "chs": "にじLリーグ優勝",
+        "chs_t": "にじLリーグ優勝",
+        "en": "にじLリーグ優勝",
+        "jp": "にじLリーグ優勝",
+        "kr": "にじLリーグ優勝"
+      }
+    },
+    "type": 0,
+    "usageCounts": {
+      "characterExchangeUsage": 0,
+      "characterMaterialUsage": 0,
+      "composeUsage": 0,
+      "exchangeReceive": 0,
+      "exchangeSpend": 0,
+      "mallListings": 0,
+      "packageContainers": 0,
+      "packageContents": 0,
+      "shopListings": 0,
+      "shopPricing": 0,
+      "sourceLimits": 0
+    }
+  },
+  {
+    "assets": {
+      "background": "",
       "icon": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/extendRes/items/common/chunjie_yiji.png",
       "loadingImage": "",
       "portraitFrame": "",
@@ -129372,7 +131894,7 @@
       "name": {
         "chs": "一姬春节表情(限时)",
         "chs_t": "一姬春節表情(限時)",
-        "en": "Ichihime Spring Festival Emoji (Limited-time)",
+        "en": "Ichihime Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：一姫",
         "kr": "이치히메 봄 축제 스탬프 (기간 한정)"
       }
@@ -129459,7 +131981,7 @@
       "name": {
         "chs": "美树春节表情(限时)",
         "chs_t": "美樹春節表情(限時)",
-        "en": "Miki Spring Festival Emoji (Limited-time)",
+        "en": "Miki Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：美樹",
         "kr": "미키 봄 축제 스탬프 (기간 한정)"
       }
@@ -129546,7 +132068,7 @@
       "name": {
         "chs": "千织春节表情(限时)",
         "chs_t": "千織春節表情(限時)",
-        "en": "Chiori Spring Festival Emoji (Limited-time)",
+        "en": "Chiori Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：千織",
         "kr": "치오리 봄 축제 스탬프 (기간 한정)"
       }
@@ -129633,7 +132155,7 @@
       "name": {
         "chs": "相原舞春节表情(限时)",
         "chs_t": "相原舞春節表情(限時)",
-        "en": "Mai Aihara Spring Festival Emoji (Limited-time)",
+        "en": "Mai Aihara Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：相原舞",
         "kr": "마이 봄 축제 스탬프 (기간 한정)"
       }
@@ -129720,7 +132242,7 @@
       "name": {
         "chs": "佳奈春节表情(限时)",
         "chs_t": "佳奈春節表情(限時)",
-        "en": "Kana Spring Festival Emoji (Limited-time)",
+        "en": "Kana Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：佳奈",
         "kr": "카나 봄 축제 스탬프 (기간 한정)"
       }
@@ -129809,7 +132331,7 @@
       "name": {
         "chs": "抚子春节表情(限时)",
         "chs_t": "撫子春節表情(限時)",
-        "en": "Nadeshiko Spring Festival Emoji (Limited-time)",
+        "en": "Nadeshiko Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：撫子",
         "kr": "나데시코 봄 축제 스탬프 (기간 한정)"
       }
@@ -129896,7 +132418,7 @@
       "name": {
         "chs": "唯春节表情(限时)",
         "chs_t": "唯春節表情(限時)",
-        "en": "Yui Spring Festival Emoji (Limited-time)",
+        "en": "Yui Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：唯",
         "kr": "유이 봄 축제 스탬프 (기간 한정)"
       }
@@ -129983,7 +132505,7 @@
       "name": {
         "chs": "璃雨春节表情(限时)",
         "chs_t": "璃雨春節表情(限時)",
-        "en": "Riu Spring Festival Emoji (Limited-time)",
+        "en": "Riu Spring Festival Emoji (limited-time)",
         "jp": "【期間限定】春節スタンプ：璃雨",
         "kr": "리우 봄 축제 스탬프 (기간 한정)"
       }
@@ -136378,7 +138900,7 @@
       "name": {
         "chs": "喵喵礼花炮（限时表情）",
         "chs_t": "喵喵禮花炮（限時表情）",
-        "en": "Firework Emoji (Limited-time)",
+        "en": "Firework Emoji (limited-time)",
         "jp": "【期間限定】ニャンニャン花火",
         "kr": "냥냥폭죽 스탬프 (기간 한정)"
       }
@@ -136564,7 +139086,7 @@
       "name": {
         "chs": "喵喵礼花炮",
         "chs_t": "喵喵禮花炮",
-        "en": "Firework Emoji (Limited-time)",
+        "en": "Firework Emoji (limited-time)",
         "jp": "【期間限定】ニャンニャン花火",
         "kr": "냥냥폭죽 스탬프 (기간 한정)"
       }
@@ -136750,7 +139272,7 @@
       "name": {
         "chs": "萨普莱斯",
         "chs_t": "薩普萊斯",
-        "en": "SURPRISE Emoji(Limited-time)",
+        "en": "SURPRISE Emoji (limited-time)",
         "jp": "【期間限定】さぷらいずぅ！",
         "kr": "서프라이즈 스탬프 (기간 한정)"
       }
@@ -136936,7 +139458,7 @@
       "name": {
         "chs": "喵喵礼花炮",
         "chs_t": "喵喵禮花炮",
-        "en": "Firework Emoji (Limited-time)",
+        "en": "Firework Emoji (limited-time)",
         "jp": "【期間限定】ニャンニャン花火",
         "kr": "냥냥폭죽 스탬프 (기간 한정)"
       }

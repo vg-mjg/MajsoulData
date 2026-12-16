@@ -1,5 +1,68 @@
 [
   {
+    "fallbackName": "26dongri shop2 b",
+    "id": 261242,
+    "image": {
+      "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs/26dongri_shop2_b.png",
+      "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs_t/26dongri_shop2_b.png",
+      "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/en_en/26dongri_shop2_b.png",
+      "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/jp/26dongri_shop2_b.png",
+      "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/kr/26dongri_shop2_b.png"
+    },
+    "text": {
+      "name": {
+        "chs": "限时优惠兑换",
+        "chs_t": "限時優惠兌換",
+        "en": "Faith Exchange: Limited-Time Offer",
+        "jp": "期間限定割引",
+        "kr": "기간 한정 할인 교환"
+      }
+    },
+    "type": "chest_shop_discount"
+  },
+  {
+    "fallbackName": "26dongri shop1 b",
+    "id": 261240,
+    "image": {
+      "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs/26dongri_shop1_b.png",
+      "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs_t/26dongri_shop1_b.png",
+      "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/en_en/26dongri_shop1_b.png",
+      "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/jp/26dongri_shop1_b.png",
+      "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/kr/26dongri_shop1_b.png"
+    },
+    "text": {
+      "name": {
+        "chs": "命运初逢",
+        "chs_t": "命運初逢",
+        "en": "Starfall Encounter",
+        "jp": "運命の出会い",
+        "kr": "운명의 만남"
+      }
+    },
+    "type": "chest_new"
+  },
+  {
+    "fallbackName": "26dongri 0",
+    "id": 261201,
+    "image": {
+      "chs": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs/26dongri_b.png",
+      "cn": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/chs_t/26dongri_b.png",
+      "en": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/en_en/26dongri_b.png",
+      "jp": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/jp/26dongri_b.png",
+      "kr": "https://files.riichi.moe/mjg/game%20resources%20and%20tools/Mahjong%20Soul/unity_raw/extracted/MyAssets/ui/activity/lobby/banner_tab/pic/kr/26dongri_b.png"
+    },
+    "text": {
+      "name": {
+        "chs": "圣星巡礼",
+        "chs_t": "聖星巡禮",
+        "en": "Beneath Hallowed Stars",
+        "jp": "聖星の巡礼",
+        "kr": "성스러운 별의 순례"
+      }
+    },
+    "type": "richman"
+  },
+  {
     "fallbackName": "26fll 0",
     "id": 261101,
     "image": {

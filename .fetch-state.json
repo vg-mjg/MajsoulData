@@ -1,26 +1,26 @@
 {
-  "audio_count": 20631,
+  "audio_count": 20943,
   "legacy_version": "0.11.252.w",
   "regions": {
     "cn": {
-      "bundle_hash": "4deaa586c80456db196c92ccda9d52c937dff000",
-      "manifest_generated_at": "2026-11-25T23:08:07Z",
-      "resource_version": "0.16.299"
+      "bundle_hash": "8167a30cb9fd1e6bc7fb32f27c766d8f3f725068",
+      "manifest_generated_at": "2026-12-16T04:07:19Z",
+      "resource_version": "0.16.303"
     },
     "en": {
-      "bundle_hash": "fb4045593b143f29e197bec07679911fa20ea653",
-      "manifest_generated_at": "2026-12-02T23:05:40Z",
-      "resource_version": "0.16.292"
+      "bundle_hash": "cb3a91ebb03229b266441e1348a71c9649d30897",
+      "manifest_generated_at": "2026-12-16T05:06:07Z",
+      "resource_version": "0.16.301"
     },
     "jp": {
-      "bundle_hash": "0be2ad707d677765944b350b27c4139b2f802f32",
-      "manifest_generated_at": "2026-12-02T23:06:47Z",
-      "resource_version": "0.16.292"
+      "bundle_hash": "d4a794cf1dfa652ea5ed671ed65395fda82ce2bd",
+      "manifest_generated_at": "2026-12-16T01:07:37Z",
+      "resource_version": "0.16.299"
     },
     "kr": {
-      "bundle_hash": "f2589d814cc34566e4d73188f4dda2d08db4f4bf",
-      "manifest_generated_at": "2026-12-02T23:07:51Z",
-      "resource_version": "0.16.292"
+      "bundle_hash": "9d08bddf8dec69c3c24a00a95364ec9bf619c90c",
+      "manifest_generated_at": "2026-12-16T05:07:20Z",
+      "resource_version": "0.16.301"
     }
   },
   "schema_version": 6
