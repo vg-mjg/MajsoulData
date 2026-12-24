@@ -1,30 +1,30 @@
 {
   "cn": {
-    "generated_at": "2026-12-22T23:08:15Z",
+    "generated_at": "2026-12-23T23:08:13Z",
     "issuer": "chs_t",
     "lua_version": "0.11.603",
     "product_version": "4.0.52",
-    "resource_version": "0.16.305"
+    "resource_version": "0.16.306"
   },
   "en": {
-    "generated_at": "2026-12-22T23:05:47Z",
+    "generated_at": "2026-12-23T23:05:45Z",
     "issuer": "en",
     "lua_version": "0.11.603",
     "product_version": "4.0.13",
-    "resource_version": "0.16.307"
+    "resource_version": "0.16.308"
   },
   "jp": {
-    "generated_at": "2026-12-22T23:06:57Z",
+    "generated_at": "2026-12-23T23:06:54Z",
     "issuer": "jp",
     "lua_version": "0.11.603",
     "product_version": "4.0.18",
-    "resource_version": "0.16.307"
+    "resource_version": "0.16.308"
   },
   "kr": {
-    "generated_at": "2026-12-22T23:09:19Z",
+    "generated_at": "2026-12-23T23:09:18Z",
     "issuer": "kr",
     "lua_version": "0.11.603",
     "product_version": "4.0.16",
-    "resource_version": "0.16.307"
+    "resource_version": "0.16.308"
   }
 }

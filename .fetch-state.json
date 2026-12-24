@@ -3,24 +3,24 @@
   "legacy_version": "0.11.252.w",
   "regions": {
     "cn": {
-      "bundle_hash": "aad4b8a4dfd25ad2ca745894bc359332f683a898",
-      "manifest_generated_at": "2026-12-22T23:08:15Z",
-      "resource_version": "0.16.305"
+      "bundle_hash": "5282a112b86f273fcdd494898bc74ee40344838d",
+      "manifest_generated_at": "2026-12-23T23:08:13Z",
+      "resource_version": "0.16.306"
     },
     "en": {
-      "bundle_hash": "79edcc851d84e4247b7e2aaa793bab840ddfc5cb",
-      "manifest_generated_at": "2026-12-22T23:05:47Z",
-      "resource_version": "0.16.307"
+      "bundle_hash": "30833331ec0ac2f79f4cff67b807addcc5a6dce9",
+      "manifest_generated_at": "2026-12-23T23:05:45Z",
+      "resource_version": "0.16.308"
     },
     "jp": {
-      "bundle_hash": "158d1b1b6c088ad9084f76dfcc70950b23f9da82",
-      "manifest_generated_at": "2026-12-22T23:06:57Z",
-      "resource_version": "0.16.307"
+      "bundle_hash": "6106388d225975d3e74382ade8df11a49066b93f",
+      "manifest_generated_at": "2026-12-23T23:06:54Z",
+      "resource_version": "0.16.308"
     },
     "kr": {
-      "bundle_hash": "2bca1891f6f6ae5812249ca2332e857d8fff88e1",
-      "manifest_generated_at": "2026-12-22T23:09:19Z",
-      "resource_version": "0.16.307"
+      "bundle_hash": "d999d8e403a2a09ebdef6cdca4f2e50af19a0b70",
+      "manifest_generated_at": "2026-12-23T23:09:18Z",
+      "resource_version": "0.16.308"
     }
   },
   "schema_version": 6
