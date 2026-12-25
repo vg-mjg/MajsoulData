@@ -21,10 +21,10 @@
     "resource_version": "0.16.308"
   },
   "kr": {
-    "generated_at": "2026-12-23T23:09:18Z",
+    "generated_at": "2026-12-24T23:00:36Z",
     "issuer": "kr",
     "lua_version": "0.11.603",
     "product_version": "4.0.16",
-    "resource_version": "0.16.308"
+    "resource_version": "0.16.309"
   }
 }

@@ -18,9 +18,9 @@
       "resource_version": "0.16.308"
     },
     "kr": {
-      "bundle_hash": "d999d8e403a2a09ebdef6cdca4f2e50af19a0b70",
-      "manifest_generated_at": "2026-12-23T23:09:18Z",
-      "resource_version": "0.16.308"
+      "bundle_hash": "e813b1743ec19c2c17362ac5d17446974bafa782",
+      "manifest_generated_at": "2026-12-24T23:00:36Z",
+      "resource_version": "0.16.309"
     }
   },
   "schema_version": 6
